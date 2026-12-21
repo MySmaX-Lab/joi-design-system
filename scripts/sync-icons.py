@@ -87,6 +87,7 @@ for c in raw:
     svg = c['svg'].replace('#131C29', '#3B4A5E')
     w = c.get('w') or float(re.search(r'width="([\d.]+)"', svg).group(1))
     h = c.get('h') or w
+    w, h = (int(v) if float(v).is_integer() else v for v in (w, h))  # 16.0 → 16 (내보내는 길마다 표기가 달라 생기는 가짜 변경 막기)
     fresh.append({'id': c['id'], 'name': c['name'], 'w': w, 'h': h, 'svg': svg})
 fresh_ids = {i['id'] for i in fresh}
 added = [i['name'] for i in fresh if i['id'] not in old]
