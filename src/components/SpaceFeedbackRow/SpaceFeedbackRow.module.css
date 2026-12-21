@@ -1,0 +1,26 @@
+/* JOI Office 공간 온도 의견 한 줄 — tokens.css 변수만 써요
+   예외: 칸 72·138·128·104·56px, 줄 43px(Figma 격자), 의견 점 8px과 점 색 #E8896B · #7FA8F0 (Figma에 변수 없음 — 질문 목록) */
+.row {
+  box-sizing: border-box; display: grid; grid-template-columns: 72px 138px minmax(128px, 1fr) 104px 56px; grid-auto-rows: 43px; column-gap: var(--spacing-16); align-items: center;
+  inline-size: 100%; margin: 0; padding: var(--spacing-8) var(--spacing-10); border: 0; border-bottom: var(--size-stroke-default) solid var(--border-neutral-tertiary);
+  background: var(--background-neutral-primary); font-family: var(--font-family-base); text-align: left;
+}
+.clickable { cursor: pointer; }
+.clickable:hover { background: var(--background-neutral-secondary); }
+.clickable:focus-visible { outline: var(--size-stroke-strong) solid var(--border-focus); outline-offset: calc(var(--size-stroke-strong) * -1); }
+.selected { background: var(--brand-background-tertiary); }
+.cell { display: flex; }
+.stack { display: flex; flex-direction: column; gap: var(--spacing-2); min-width: 0; }
+.space { font: var(--font-body-md-semibold); color: var(--text-neutral-primary); }
+.sub { font: var(--font-caption-regular); color: var(--text-neutral-tertiary); }
+.votes { display: flex; align-items: center; gap: var(--spacing-12); }
+.vote { display: inline-flex; align-items: center; gap: var(--spacing-4); font: var(--font-body-md-regular); color: var(--text-neutral-primary); white-space: nowrap; }
+.count { font: var(--font-body-md-semibold); }
+.dot { inline-size: 8px; block-size: 8px; border-radius: var(--radius-full); }
+.hot { background: #e8896b; }
+.cold { background: #7fa8f0; }
+.temp { display: inline-flex; align-items: baseline; gap: 5px; font: var(--font-body-md-regular); color: var(--text-neutral-primary); white-space: nowrap; }
+.level { font: var(--font-caption-semibold); }
+.high { color: var(--status-danger-text); }
+.low { color: var(--brand-text-primary); }
+.time { font: var(--font-body-sm-regular); color: var(--text-neutral-muted); white-space: nowrap; }

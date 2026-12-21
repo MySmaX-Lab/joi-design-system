@@ -1,0 +1,18 @@
+/* JOI Office 연차 잔여 한 줄 — tokens.css 변수만 써요 (예외: 줄 44px, 칸 너비 — Wide 246·120×4·192, Compact 202·68×4, Figma 격자) */
+.row {
+  box-sizing: border-box; display: grid; grid-auto-rows: 44px; column-gap: var(--spacing-12); align-items: center;
+  inline-size: 100%; margin: 0; padding: var(--spacing-8) var(--spacing-10); border: 0; border-bottom: var(--size-stroke-default) solid var(--border-neutral-tertiary);
+  background: var(--background-neutral-primary); font-family: var(--font-family-base); text-align: left;
+}
+.wide { grid-template-columns: 246px 120px 120px 120px 120px 192px; }
+.compact { grid-template-columns: 202px 68px 68px 68px 68px; }
+.clickable { cursor: pointer; }
+.clickable:hover { background: var(--background-neutral-secondary); }
+.clickable:focus-visible { outline: var(--size-stroke-strong) solid var(--border-focus); outline-offset: calc(var(--size-stroke-strong) * -1); }
+.selected { background: var(--brand-background-tertiary); }
+.person { display: flex; flex-direction: column; gap: var(--spacing-2); min-width: 0; }
+.name { font: var(--font-body-md-semibold); color: var(--text-neutral-primary); }
+.joined { font: var(--font-caption-regular); color: var(--text-neutral-muted); }
+.num { font: var(--font-body-md-regular); color: var(--text-neutral-primary); }
+.remaining { font: var(--font-heading-section); color: var(--text-neutral-primary); }
+.next { font: var(--font-body-md-regular); color: var(--text-neutral-secondary); }

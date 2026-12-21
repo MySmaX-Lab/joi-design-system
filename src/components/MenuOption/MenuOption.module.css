@@ -1,0 +1,26 @@
+/* JOI Office 펼침 메뉴 선택지 — tokens.css 변수만 써요 (예외: 줄 높이 44px) */
+.option {
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-10);
+  min-block-size: 44px;
+  padding: 0 var(--spacing-10);
+  border-radius: var(--radius-sm);
+  font-family: var(--font-family-base);
+  cursor: pointer;
+}
+.option:hover { background: var(--background-neutral-secondary); }
+.selected, .selected:hover { background: var(--brand-background-secondary); }
+.selected .name { color: var(--brand-text-primary); }
+/* 고를 수 없는 줄(예약 불가): 회색 바탕 + 흐린 글자, 마우스 올려도 그대로 */
+.disabled, .disabled:hover { background: var(--background-neutral-secondary); cursor: default; }
+.disabled .name, .disabled .meta { color: var(--text-neutral-disabled); }
+.option:focus-visible { outline: var(--size-stroke-strong) solid var(--border-focus); outline-offset: calc(var(--size-stroke-strong) * -1); }
+.text { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: var(--spacing-2); }
+.name { font: var(--font-body-md-semibold); color: var(--text-neutral-primary); }
+.detail { font: var(--font-caption-regular); color: var(--text-neutral-muted); }
+.meta { flex: none; font: var(--font-caption-semibold); }
+.success { color: var(--status-success-text); }
+.neutral { color: var(--text-neutral-tertiary); }
+.brand { color: var(--brand-text-primary); }

@@ -1,0 +1,34 @@
+/* JOI Office 상태 배지 — tokens.css 변수만 써요 */
+.badge {
+  --badge-bg: var(--brand-background-secondary);
+  --badge-fg: var(--brand-text-primary);
+  --badge-dot: var(--brand-background-primary);
+
+  box-sizing: border-box;
+  display: inline-flex;
+  align-items: center;
+  gap: var(--spacing-4);
+  height: var(--size-24);
+  padding: 0 var(--spacing-8);
+  border-radius: var(--radius-full);
+  background: var(--badge-bg);
+  color: var(--badge-fg);
+  font: var(--font-caption-semibold);
+  white-space: nowrap;
+  vertical-align: middle;
+}
+.sm { height: var(--size-20); }
+
+.dot {
+  flex: none;
+  width: var(--spacing-6);
+  height: var(--spacing-6);
+  border-radius: var(--radius-full);
+  background: var(--badge-dot);
+}
+
+.brand   { --badge-bg: var(--brand-background-secondary); --badge-fg: var(--brand-text-primary);      --badge-dot: var(--brand-background-primary); }
+.success { --badge-bg: var(--status-success-background);  --badge-fg: var(--status-success-text);     --badge-dot: var(--status-success-indicator); }
+.warning { --badge-bg: var(--status-warning-background);  --badge-fg: var(--status-warning-text);     --badge-dot: var(--status-warning-indicator); }
+.danger  { --badge-bg: var(--status-danger-background);   --badge-fg: var(--status-danger-text);      --badge-dot: var(--status-danger-indicator); }
+.neutral { --badge-bg: var(--background-neutral-tertiary); --badge-fg: var(--text-neutral-secondary); --badge-dot: var(--text-neutral-muted); }

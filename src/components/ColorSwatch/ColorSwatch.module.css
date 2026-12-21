@@ -1,0 +1,8 @@
+/* JOI Office 일정 색 고르기 칸 — tokens.css 변수만 써요 */
+.swatch {
+  box-sizing: border-box; display: inline-flex; align-items: center; justify-content: center; inline-size: var(--size-28); block-size: var(--size-28);
+  margin: 0; padding: 0; border: 0; border-radius: var(--radius-full); font: var(--font-body-sm-semibold); color: var(--text-inverse-primary); cursor: pointer;
+}
+.swatch:focus-visible { outline: var(--size-stroke-strong) solid var(--border-focus); outline-offset: var(--spacing-2); }
+.group { display: flex; flex-wrap: wrap; gap: var(--spacing-8); }
+.selected { box-shadow: 0 0 0 var(--size-stroke-strong) var(--background-neutral-primary), 0 0 0 calc(var(--size-stroke-strong) * 2) var(--brand-border-primary); }

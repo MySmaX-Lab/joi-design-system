@@ -1,0 +1,23 @@
+/* JOI Office 숫자 배지 — tokens.css 변수만 써요 */
+.count {
+  box-sizing: border-box;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: var(--size-20);
+  height: var(--size-20);
+  padding: 0 var(--spacing-6);
+  border-radius: var(--radius-full);
+  font: var(--font-caption-semibold);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.sm {
+  min-width: var(--size-18);
+  height: var(--size-18);
+  padding: 0 var(--spacing-4);
+  font: var(--font-badge);
+}
+.brand   { background: var(--brand-background-primary);   color: var(--text-inverse-primary); }
+.neutral { background: var(--background-neutral-tertiary); color: var(--text-neutral-tertiary); }
+.danger  { background: var(--status-danger-solid);    color: var(--text-inverse-primary); }

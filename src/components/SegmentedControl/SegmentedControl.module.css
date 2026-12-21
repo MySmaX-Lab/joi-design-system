@@ -1,0 +1,13 @@
+/* JOI Office 구간 선택 — tokens.css 변수만 써요 */
+.control { box-sizing: border-box; display: inline-flex; padding: var(--spacing-4); gap: 0; background: var(--background-neutral-tertiary); border-radius: var(--radius-md); font-family: var(--font-family-base); }
+.lg { border-radius: var(--radius-lg); }
+.fill { display: flex; inline-size: 100%; }
+.fill .segment { flex: 1; }
+.segment { position: relative; box-sizing: border-box; display: inline-flex; align-items: center; justify-content: center; block-size: var(--size-control-sm); padding: 0 var(--spacing-14); border-radius: var(--radius-sm); color: var(--text-neutral-tertiary); cursor: pointer; }
+.lg .segment { block-size: var(--size-control-lg); padding: 0 var(--spacing-16); border-radius: var(--radius-md); }
+.label { font: var(--font-body-md-semibold); white-space: nowrap; }
+.input { position: absolute; inset: 0; margin: 0; opacity: 0; cursor: inherit; }
+.segment:has(.input:checked) { background: var(--background-neutral-primary); box-shadow: var(--shadow-xs); color: var(--text-neutral-primary); }
+.segment:has(.input:focus-visible) { outline: var(--size-stroke-strong) solid var(--border-focus); outline-offset: var(--spacing-2); }
+.disabled { cursor: default; color: var(--text-neutral-disabled); }
+.disabled:has(.input:checked) { box-shadow: none; color: var(--text-neutral-disabled); }

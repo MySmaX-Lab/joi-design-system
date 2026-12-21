@@ -1,0 +1,12 @@
+/* JOI Office 설정 카드 — tokens.css 변수만 써요 (예외: 아이콘 칸 32px, 아래 버튼 왼쪽 -12px 맞춤) */
+.card { box-sizing: border-box; display: flex; flex-direction: column; gap: var(--spacing-12); padding: var(--spacing-20); border: var(--size-stroke-default) solid var(--border-neutral-tertiary); border-radius: var(--radius-xl); background: var(--background-neutral-primary); }
+.head { display: flex; align-items: center; justify-content: space-between; gap: var(--spacing-12); min-block-size: var(--size-control-md); }
+.heading { display: flex; align-items: center; gap: var(--spacing-10); min-width: 0; }
+.tile { flex: none; display: inline-flex; align-items: center; justify-content: center; inline-size: 32px; block-size: 32px; border-radius: var(--radius-md); background: var(--background-neutral-tertiary); color: var(--text-neutral-primary); }
+.title { margin: 0; font: var(--font-heading-section); color: var(--text-neutral-primary); }
+.actions { display: flex; gap: var(--spacing-8); }
+.note { padding-right: var(--spacing-4); font: var(--font-caption-regular); color: var(--text-neutral-muted); }
+.footer { display: flex; margin-left: -12px; }
+/* 제목 줄과 표 사이는 구분선 없이 12px — 관리자 표 카드(요청·연차·멤버)와 같아요. 표 아래 버튼 줄은 14px */
+.body { display: flex; flex-direction: column; gap: var(--spacing-14); }
+.body > :first-child > :first-child { border-top: 0; }

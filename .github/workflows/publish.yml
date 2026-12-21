@@ -1,0 +1,31 @@
+# GitHub에서 릴리스를 만들면(Publish release) 검사 → 빌드 → GitHub Packages 배포를 자동으로 해요.
+# 태그는 v + package.json 버전(예: v0.2.1)이어야 해요.
+name: publish
+on:
+  release:
+    types: [published]
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      packages: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          registry-url: https://npm.pkg.github.com
+          scope: '@mysmax-lab'
+      - name: 태그와 package.json 버전이 같은지 확인
+        run: |
+          v="v$(node -p "require('./package.json').version")"
+          if [ "$v" != "${GITHUB_REF_NAME}" ]; then echo "태그(${GITHUB_REF_NAME})와 package.json 버전($v)이 달라요"; exit 1; fi
+      - run: npm ci
+      - name: 검사 (타입 · 코드 규칙 · 계약)
+        run: npx tsc --noEmit -p . && npx oxlint src demo && python3 scripts/check-contract.py
+      - run: npm run build:lib
+      - run: npm publish
+        env:
+          NODE_AUTH_TOKEN: ${{ secrets.GITHUB_TOKEN }}

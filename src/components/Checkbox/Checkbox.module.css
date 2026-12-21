@@ -1,0 +1,18 @@
+/* JOI Office 체크박스 — tokens.css 변수만 써요 (예외: 체크 아이콘 14px, 비활성 40%) */
+.wrap { display: inline-flex; align-items: center; gap: var(--spacing-8); font: var(--font-body-md-regular); color: var(--text-neutral-primary); cursor: pointer; }
+.box { position: relative; display: inline-flex; flex: none; }
+.input {
+  -webkit-appearance: none; appearance: none; margin: 0;
+  box-sizing: border-box; inline-size: var(--size-18); block-size: var(--size-18);
+  border: var(--size-stroke-default) solid var(--control-border-default);
+  border-radius: var(--radius-xs);
+  background: var(--background-neutral-primary);
+  cursor: inherit;
+}
+.wrap:hover .input:not(:checked):not(.mixed) { border-color: var(--control-border-hover); }
+.input:checked, .input.mixed { border-color: var(--brand-background-primary); background: var(--brand-background-primary); }
+.input:focus-visible { outline: var(--size-stroke-strong) solid var(--border-focus); outline-offset: var(--size-stroke-default); }
+.mark { position: absolute; inset: 0; display: none; align-items: center; justify-content: center; color: var(--text-inverse-primary); pointer-events: none; }
+.input:checked + .mark, .input.mixed + .mark { display: inline-flex; }
+.disabled { opacity: 0.4; cursor: default; }
+.label { min-width: 0; }

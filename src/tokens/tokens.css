@@ -1,0 +1,174 @@
+/* JOI Office 디자인 토큰 — 자동 생성 파일이에요. 직접 고치지 말고 Figma 변수를 바꾼 뒤 다시 생성하세요. */
+/* 원본: tokens.json (Design Tokens Format 2025.10) */
+
+:root {
+  /* 01. Primitives — 원본 색. 화면 코드에서는 직접 쓰지 말고 아래 Semantic을 쓰세요. */
+  --gray-0: #ffffff;
+  --gray-25: #f8fafc;
+  --gray-50: #f5f7fa;
+  --gray-100: #eff4fa;
+  --gray-150: #e4ebf4;
+  --gray-200: #d8e2ed;
+  --gray-300: #c6d2e2;
+  --gray-400: #97a8bd;
+  --gray-500: #73859d;
+  --gray-550: #64768e;
+  --gray-600: #55667d;
+  --gray-700: #3b4a5e;
+  --gray-900: #131c29;
+  --gray-900-alpha-40: rgb(19 28 41 / 0.4);
+  --blue-50: #f3f5ff;
+  --blue-100: #eef1ff;
+  --blue-200: #c9d2ff;
+  --blue-600: #3f57e0;
+  --blue-700: #374dc5;
+  --blue-800: #3042aa;
+  --red-25: #fff5f5;
+  --red-50: #ffefef;
+  --red-100: #fed1d0;
+  --red-500: #fa474c;
+  --red-600: #e43037;
+  --red-700: #d4212d;
+  --red-800: #b01f28;
+  --red-900: #921a21;
+  --green-50: #edf7f1;
+  --green-100: #b2f1c8;
+  --green-500: #15bd63;
+  --green-700: #047e39;
+  --orange-50: #fff6e5;
+  --orange-500: #fea919;
+  --orange-700: #ad5002;
+
+  /* 02. Semantic — 화면 코드에서 쓰는 색 */
+  --text-neutral-primary: var(--gray-900); /* 제목, 본문, 입력한 값 */
+  --text-neutral-secondary: var(--gray-700); /* 본문 보조, 표 셀, 기본 아이콘 */
+  --text-neutral-tertiary: var(--gray-600); /* 라벨, 설명 문구, 목록·입력칸 안 아이콘 */
+  --text-neutral-placeholder: var(--gray-550); /* 입력칸 안내 글자 */
+  --text-neutral-muted: var(--gray-500); /* 큰 글자 보조 정보, 보조 아이콘 (작은 글자에는 쓰지 않음) */
+  --text-neutral-disabled: var(--gray-400); /* 비활성 글자·아이콘 */
+  --text-inverse-primary: var(--gray-0); /* 파랑·남색 배경 위 글자 */
+  --background-neutral-canvas: var(--gray-50); /* 페이지 바탕 */
+  --background-neutral-primary: var(--gray-0); /* 카드, 창, 입력칸 */
+  --background-neutral-secondary: var(--gray-25); /* 옅은 영역, 표 머리, 보조 버튼·목록 행 마우스 올림 */
+  --background-neutral-tertiary: var(--gray-100); /* 회색 칩, 비활성 버튼, 보조 버튼 누름 */
+  --background-neutral-overlay: var(--gray-900-alpha-40); /* 팝업 뒤 어두운 막 */
+  --background-neutral-hover: var(--gray-150); /* 회색 바탕 버튼 마우스 올림 (스테퍼 −·+ 등) */
+  --background-inverse-primary: var(--gray-900); /* 스낵바, 툴팁 */
+  --border-neutral-primary: var(--gray-200); /* 입력칸, 보조 버튼 테두리 */
+  --border-neutral-secondary: var(--gray-150); /* 카드, 창 테두리, 사이드바 경계 */
+  --border-neutral-tertiary: var(--gray-100); /* 목록·표 행 구분선 */
+  --border-focus: var(--blue-600);
+  --brand-text-primary: var(--blue-600); /* 링크, 선택된 탭, 강조 숫자, 연파랑 칩 글자 */
+  --brand-background-primary: var(--blue-600); /* 토글 켜짐, 체크박스 선택, 알림 숫자 뱃지 */
+  --brand-background-secondary: var(--blue-100); /* 선택된 행·칩 배경 */
+  --brand-background-tertiary: var(--blue-50); /* 옅은 강조 영역 */
+  --brand-border-primary: var(--blue-600); /* 선택된 입력칸, 키보드 포커스, 선택 탭 밑줄 */
+  --brand-border-secondary: var(--blue-200); /* 선택된 카드·칩 테두리 */
+  --button-primary-default: var(--blue-600); /* 주 버튼 배경 */
+  --button-primary-hover: var(--blue-700); /* 주 버튼 마우스 올림 */
+  --button-primary-pressed: var(--blue-800); /* 주 버튼 누름 */
+  --button-danger-default: var(--red-700); /* 위험 버튼 배경 */
+  --button-danger-hover: var(--red-800); /* 위험 버튼 마우스 올림 */
+  --button-danger-pressed: var(--red-900); /* 위험 버튼 누름 */
+  --button-disabled-default: var(--gray-300); /* 비활성 버튼 배경 (흰 글자와 함께) */
+  --button-danger-subtle-hover: var(--red-50);
+  --button-danger-subtle-pressed: var(--red-100);
+  --button-danger-subtle-text-pressed: var(--red-800); /* 보조·고스트 위험 버튼 누름 상태 글자 */
+  --status-success-text: var(--green-700); /* 완료·연결됨 글자 */
+  --status-success-indicator: var(--green-500); /* 연결됨 점, 완료 아이콘 */
+  --status-success-background: var(--green-50); /* 완료 뱃지·안내 상자 */
+  --status-success-border-subtle: var(--green-100); /* 완료·켜짐 안내 상자 테두리 */
+  --status-warning-text: var(--orange-700); /* 처리 중·확인 필요 글자, 단독 경고 아이콘 */
+  --status-warning-indicator: var(--orange-500); /* 처리 중 점 (글자와 함께일 때만) */
+  --status-warning-background: var(--orange-50); /* 처리 중 뱃지·안내 상자 */
+  --status-danger-text: var(--red-700); /* 오류·삭제·실패 글자와 아이콘 */
+  --status-danger-background: var(--red-25); /* 오류 안내 상자 */
+  --status-danger-border: var(--red-600); /* 오류가 난 입력칸 테두리 */
+  --status-danger-border-subtle: var(--red-100); /* 오류 안내 상자 테두리 */
+  --status-danger-indicator: var(--red-500);
+  --status-danger-solid: var(--red-700); /* 흰 글자를 올리는 빨강 바탕 (빨강 숫자 배지) */
+  --switch-track-on: var(--blue-600);
+  --switch-track-on-hover: var(--blue-700);
+  --switch-track-off: var(--gray-300);
+  --switch-track-off-hover: var(--gray-400);
+  --switch-thumb: var(--gray-0);
+  --control-border-default: var(--gray-400);
+  --control-border-hover: var(--gray-500);
+
+  /* 03. Dimensions — 간격·모서리·크기 (px) */
+  --spacing-2: 2px; /* 간격·안쪽 여백 */
+  --spacing-4: 4px; /* 간격·안쪽 여백 */
+  --spacing-6: 6px; /* 간격·안쪽 여백 */
+  --spacing-8: 8px; /* 간격·안쪽 여백 */
+  --spacing-10: 10px; /* 간격·안쪽 여백 */
+  --spacing-12: 12px; /* 간격·안쪽 여백 */
+  --spacing-14: 14px; /* 간격·안쪽 여백 */
+  --spacing-16: 16px; /* 간격·안쪽 여백 */
+  --spacing-20: 20px; /* 간격·안쪽 여백 */
+  --spacing-24: 24px; /* 간격·안쪽 여백 */
+  --spacing-28: 28px; /* 간격·안쪽 여백 */
+  --spacing-32: 32px; /* 간격·안쪽 여백 */
+  --spacing-40: 40px; /* 간격·안쪽 여백 */
+  --spacing-48: 48px; /* 간격·안쪽 여백 */
+  --radius-xs: 4px; /* 체크박스, 작은 뱃지 */
+  --radius-sm: 8px; /* 일정 칩, 작은 버튼 */
+  --radius-md: 10px; /* 버튼, 입력칸 */
+  --radius-lg: 12px; /* 드롭다운, 카드 안 상자 */
+  --radius-xl: 16px; /* 카드 */
+  --radius-2xl: 20px; /* 팝업, 설정 창 */
+  --radius-full: 999px; /* 토글, 상태 뱃지, 알약형 칩 */
+  --size-12: 12px;
+  --size-16: 16px;
+  --size-18: 18px; /* 체크박스, 작은 아이콘 */
+  --size-20: 20px; /* 아이콘, 상태 뱃지 */
+  --size-24: 24px; /* 토글, 작은 칩 */
+  --size-28: 28px; /* 칩 */
+  --size-36: 36px;
+  --size-control-sm: 32px; /* 작은 버튼, 필터 칩 */
+  --size-control-md: 36px; /* 보조 버튼, 세그먼트 */
+  --size-control-lg: 40px; /* 입력칸, 드롭다운, 주 버튼 */
+  --size-control-xl: 48px;
+  --size-tab: 44px; /* 탭 바 */
+  --size-row-table: 48px; /* 표 한 줄 행 */
+  --size-row-list: 56px; /* 설정 창 목록 행 */
+  --size-row-table-2line: 60px; /* 표 두 줄 행 */
+  --size-layout-content-max: 1040px; /* 관리자 본문 최대 폭 */
+  --size-layout-sidebar: 150px; /* 사이드바 폭 (150px, 컴포넌트·화면 실제 폭) */
+  --size-layout-modal-sm: 440px; /* 확인 팝업 폭 */
+  --size-layout-modal-md: 480px; /* 입력 팝업 폭 */
+  --size-layout-modal-lg: 640px; /* 설정 창 폭 */
+  --size-stroke-default: 1px; /* 테두리, 구분선 */
+  --size-stroke-strong: 2px; /* 선택 탭 밑줄, 포커스 */
+  --size-stroke-accent: 3px; /* 선택 행·일정 색상 막대 */
+  --size-stroke-icon: 1.5px; /* 아이콘 선 */
+
+  /* Typography — 사용법: font: var(--font-body-md-regular); */
+  --font-family-base: Pretendard, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+  --font-display: 700 34px/40px var(--font-family-base); /* 온도 같은 큰 숫자 */
+  --font-heading-page: 700 26px/34px var(--font-family-base); /* 페이지 제목 */
+  --font-heading-modal: 700 20px/28px var(--font-family-base); /* 팝업·상세 창 제목 */
+  --font-heading-card: 700 18px/26px var(--font-family-base); /* 카드 제목 */
+  --font-heading-section: 700 16px/24px var(--font-family-base); /* 섹션 제목 */
+  --font-body-lg-regular: 400 15px/22px var(--font-family-base); /* 목록 항목, 일정 제목 */
+  --font-body-lg-medium: 500 15px/22px var(--font-family-base);
+  --font-body-lg-semibold: 600 15px/22px var(--font-family-base);
+  --font-body-md-regular: 400 14px/20px var(--font-family-base); /* 본문, 라벨, 입력값, 버튼 */
+  --font-body-md-medium: 500 14px/20px var(--font-family-base);
+  --font-body-md-semibold: 600 14px/20px var(--font-family-base);
+  --font-body-sm-regular: 400 13px/18px var(--font-family-base); /* 보조 정보, 작은 버튼, 표 셀 */
+  --font-body-sm-medium: 500 13px/18px var(--font-family-base);
+  --font-body-sm-semibold: 600 13px/18px var(--font-family-base);
+  --font-caption-regular: 400 12px/18px var(--font-family-base); /* 시간, 도움말, 상태 뱃지 */
+  --font-caption-medium: 500 12px/18px var(--font-family-base);
+  --font-caption-semibold: 600 12px/18px var(--font-family-base);
+  --font-badge: 600 11px/16px var(--font-family-base); /* 숫자 뱃지, 사이드바 표시 */
+  --font-body-xl-semibold: 600 18px/24px var(--font-family-base); /* 큰 숫자 값 (Stepper Inline의 온도 등) */
+
+  /* Shadow — 사용법: box-shadow: var(--shadow-sm); */
+  --shadow-xs: 0px 1px 3px 0px rgb(19 28 41 / 0.12); /* 선택된 탭·세그먼트, 토글 손잡이 */
+  --shadow-sm: 0px 4px 20px 0px rgb(19 28 41 / 0.04); /* 카드 */
+  --shadow-md: 0px 6px 16px 0px rgb(19 28 41 / 0.1); /* 떠 있는 버튼 */
+  --shadow-lg: 0px 12px 32px 0px rgb(19 28 41 / 0.14); /* 드롭다운, 목록 팝오버, 스낵바 */
+  --shadow-xl: 0px 24px 60px 0px rgb(19 28 41 / 0.22); /* 팝업, 설정 창 */
+  --shadow-panel: -12px 0px 40px 0px rgb(19 28 41 / 0.14); /* 오른쪽에서 열리는 패널 */
+}

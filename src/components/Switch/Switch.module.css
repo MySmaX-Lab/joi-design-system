@@ -1,0 +1,61 @@
+/* JOI Office 스위치 — tokens.css 변수만 써요 */
+.switch {
+  --sw-w: var(--size-36);
+  --sw-h: var(--size-20);
+  --sw-thumb: var(--size-16);
+  --sw-track: var(--switch-track-off);
+  --sw-track-hover: var(--switch-track-off-hover);
+
+  box-sizing: border-box;
+  position: relative;
+  flex: none;
+  display: inline-block;
+  width: var(--sw-w);
+  height: var(--sw-h);
+  padding: 0;
+  border: 0;
+  border-radius: var(--radius-full);
+  background: var(--sw-track);
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+  -webkit-tap-highlight-color: transparent;
+}
+.sm {
+  --sw-w: var(--size-28);
+  --sw-h: var(--size-16);
+  --sw-thumb: var(--size-12);
+}
+.switch[data-state='on'] {
+  --sw-track: var(--switch-track-on);
+  --sw-track-hover: var(--switch-track-on-hover);
+}
+.switch:hover:not(:disabled) {
+  background: var(--sw-track-hover);
+}
+
+.thumb {
+  position: absolute;
+  top: var(--spacing-2);
+  left: var(--spacing-2);
+  width: var(--sw-thumb);
+  height: var(--sw-thumb);
+  border-radius: var(--radius-full);
+  background: var(--switch-thumb);
+  box-shadow: var(--shadow-xs);
+  transition: transform 0.15s ease;
+}
+.switch[data-state='on'] .thumb {
+  transform: translateX(calc(var(--sw-w) - var(--sw-thumb) - 2 * var(--spacing-2)));
+}
+
+.switch:focus-visible {
+  outline: var(--size-stroke-strong) solid var(--border-focus);
+  outline-offset: var(--spacing-2);
+}
+.switch:disabled {
+  opacity: 0.4; /* Figma Disabled: 스위치 전체 40% */
+  cursor: not-allowed;
+}
+@media (prefers-reduced-motion: reduce) {
+  .switch, .thumb { transition: none; }
+}

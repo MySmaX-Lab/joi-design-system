@@ -1,0 +1,39 @@
+/* JOI Office 공간 목록 한 칸 — tokens.css 변수만 써요 (예외: 상태 점 7px, 행 높이 44px) */
+.item {
+  box-sizing: border-box;
+  display: grid;
+  grid-template-columns: var(--size-36) minmax(0, 1fr) auto;
+  align-items: center;
+  column-gap: var(--spacing-12);
+  grid-auto-rows: minmax(44px, auto); /* Figma 행 높이 44 — 크기 변수 없음 */
+  inline-size: 100%;
+  padding: var(--spacing-10) var(--spacing-12);
+  border: 0;
+  border-radius: var(--radius-lg);
+  background: transparent;
+  font-family: var(--font-family-base);
+  text-align: start;
+  color: inherit;
+  cursor: pointer;
+}
+.item:hover { background: var(--background-neutral-secondary); }
+.selected, .selected:hover { background: var(--brand-background-tertiary); }
+.item:focus-visible { outline: var(--size-stroke-strong) solid var(--border-focus); outline-offset: calc(var(--size-stroke-strong) * -1); }
+.tile {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  inline-size: var(--size-36);
+  block-size: var(--size-36);
+  border-radius: var(--radius-md);
+  background: var(--background-neutral-tertiary);
+  color: var(--text-neutral-secondary);
+}
+.tile > svg { inline-size: var(--size-18); block-size: var(--size-18); }
+.text { min-width: 0; display: flex; flex-direction: column; gap: var(--spacing-2); }
+.name { font: var(--font-body-lg-semibold); color: var(--text-neutral-primary); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.detail { font: var(--font-caption-regular); color: var(--text-neutral-tertiary); }
+.state { display: inline-flex; align-items: center; gap: var(--spacing-6); font: var(--font-body-sm-semibold); color: var(--text-neutral-muted); white-space: nowrap; }
+.dot { box-sizing: border-box; inline-size: 7px; block-size: 7px; border-radius: var(--radius-full); border: var(--size-stroke-default) solid var(--text-neutral-disabled); }
+.occupied { color: var(--text-neutral-secondary); }
+.occupied .dot { border-color: var(--brand-background-primary); background: var(--brand-background-primary); }

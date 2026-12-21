@@ -1,0 +1,338 @@
+[
+ {
+  "story": "목록-activitylogrow--default",
+  "violations": []
+ },
+ {
+  "story": "목록-apikeyrow--list",
+  "violations": []
+ },
+ {
+  "story": "표시-avatar--default",
+  "violations": []
+ },
+ {
+  "story": "표시-avatar--warning",
+  "violations": []
+ },
+ {
+  "story": "표시-badge--tones",
+  "violations": []
+ },
+ {
+  "story": "동작-button--primary",
+  "violations": []
+ },
+ {
+  "story": "동작-button--secondary",
+  "violations": []
+ },
+ {
+  "story": "동작-button--ghost",
+  "violations": []
+ },
+ {
+  "story": "동작-button--danger",
+  "violations": []
+ },
+ {
+  "story": "동작-button--loading",
+  "violations": []
+ },
+ {
+  "story": "동작-button--disabled",
+  "violations": []
+ },
+ {
+  "story": "동작-button--sizes",
+  "violations": []
+ },
+ {
+  "story": "일정-calendarday--states",
+  "violations": []
+ },
+ {
+  "story": "일정-calendarevent--default",
+  "violations": []
+ },
+ {
+  "story": "일정-calendarevent--range",
+  "violations": []
+ },
+ {
+  "story": "입력-checkbox--default",
+  "violations": []
+ },
+ {
+  "story": "입력-checkbox--checked",
+  "violations": []
+ },
+ {
+  "story": "입력-checkbox--indeterminate",
+  "violations": []
+ },
+ {
+  "story": "입력-checkbox--disabled",
+  "violations": []
+ },
+ {
+  "story": "입력-colorbutton--default",
+  "violations": []
+ },
+ {
+  "story": "입력-colorswatch--group",
+  "violations": []
+ },
+ {
+  "story": "표시-countbadge--default",
+  "violations": []
+ },
+ {
+  "story": "표시-countbadge--over-99",
+  "violations": []
+ },
+ {
+  "story": "일정-datepickerday--states",
+  "violations": []
+ },
+ {
+  "story": "입력-daytoggle--square",
+  "violations": []
+ },
+ {
+  "story": "입력-daytoggle--round",
+  "violations": []
+ },
+ {
+  "story": "공간-devicecard--toggle",
+  "violations": []
+ },
+ {
+  "story": "공간-devicecard--read-only",
+  "violations": []
+ },
+ {
+  "story": "공간-devicecard--error",
+  "violations": []
+ },
+ {
+  "story": "공간-feedbackprompt--default",
+  "violations": []
+ },
+ {
+  "story": "입력-filterchip--default",
+  "violations": []
+ },
+ {
+  "story": "동작-floatingbutton--default",
+  "violations": []
+ },
+ {
+  "story": "입력-ghostinput--default",
+  "violations": []
+ },
+ {
+  "story": "동작-iconbutton--default",
+  "violations": []
+ },
+ {
+  "story": "목록-infoitem--default",
+  "violations": []
+ },
+ {
+  "story": "입력-inlineselect--default",
+  "violations": []
+ },
+ {
+  "story": "입력-input--default",
+  "violations": []
+ },
+ {
+  "story": "입력-input--invalid",
+  "violations": []
+ },
+ {
+  "story": "입력-input--with-icons",
+  "violations": []
+ },
+ {
+  "story": "입력-inputchip--tones",
+  "violations": []
+ },
+ {
+  "story": "표시-joimascot--default",
+  "violations": []
+ },
+ {
+  "story": "목록-leaveapprovalrow--wide",
+  "violations": []
+ },
+ {
+  "story": "목록-leavebalancerow--wide",
+  "violations": []
+ },
+ {
+  "story": "목록-leaverecordrow--default",
+  "violations": []
+ },
+ {
+  "story": "입력-listtoggle--on",
+  "violations": []
+ },
+ {
+  "story": "입력-listtoggle--off",
+  "violations": []
+ },
+ {
+  "story": "목록-memberrow--wide",
+  "violations": []
+ },
+ {
+  "story": "목록-memberrow--compact",
+  "violations": []
+ },
+ {
+  "story": "공간-menuoption--default",
+  "violations": []
+ },
+ {
+  "story": "공간-myrequestrow--default",
+  "violations": []
+ },
+ {
+  "story": "카드-mytaskscard--default",
+  "violations": []
+ },
+ {
+  "story": "배치-navitem--default",
+  "violations": []
+ },
+ {
+  "story": "배치-navitem--selected",
+  "violations": []
+ },
+ {
+  "story": "배치-pageheader--default",
+  "violations": []
+ },
+ {
+  "story": "배치-panelheader--default",
+  "violations": []
+ },
+ {
+  "story": "입력-radio--group",
+  "violations": []
+ },
+ {
+  "story": "입력-radiocard--group",
+  "violations": []
+ },
+ {
+  "story": "공간-requesthistoryrow--default",
+  "violations": []
+ },
+ {
+  "story": "카드-resultnote--default",
+  "violations": []
+ },
+ {
+  "story": "일정-schedulerow--default",
+  "violations": []
+ },
+ {
+  "story": "입력-segmentedcontrol--default",
+  "violations": []
+ },
+ {
+  "story": "입력-select--grouped",
+  "violations": []
+ },
+ {
+  "story": "공간-sensorreading--default",
+  "violations": []
+ },
+ {
+  "story": "카드-settingscard--default",
+  "violations": []
+ },
+ {
+  "story": "목록-setupstep--default",
+  "violations": []
+ },
+ {
+  "story": "배치-sidepanel--default",
+  "violations": []
+ },
+ {
+  "story": "배치-sidebar--staff",
+  "violations": []
+ },
+ {
+  "story": "표시-snackbar--default",
+  "violations": []
+ },
+ {
+  "story": "목록-spacefeedbackrow--default",
+  "violations": []
+ },
+ {
+  "story": "공간-spaceheader--default",
+  "violations": []
+ },
+ {
+  "story": "공간-spacelistitem--default",
+  "violations": []
+ },
+ {
+  "story": "목록-spacerequestrow--default",
+  "violations": []
+ },
+ {
+  "story": "목록-spacerequestrow--auto-detected",
+  "violations": []
+ },
+ {
+  "story": "공간-statusbanner--empty",
+  "violations": []
+ },
+ {
+  "story": "입력-stepper--default",
+  "violations": []
+ },
+ {
+  "story": "입력-switch--off",
+  "violations": []
+ },
+ {
+  "story": "입력-switch--on",
+  "violations": []
+ },
+ {
+  "story": "입력-switch--disabled",
+  "violations": []
+ },
+ {
+  "story": "입력-tabs--underline",
+  "violations": []
+ },
+ {
+  "story": "입력-tabs--pill",
+  "violations": []
+ },
+ {
+  "story": "입력-textarea--default",
+  "violations": []
+ },
+ {
+  "story": "입력-titleinput--default",
+  "violations": []
+ },
+ {
+  "story": "카드-todayschedulecard--default",
+  "violations": []
+ },
+ {
+  "story": "카드-todayschedulecard--empty",
+  "violations": []
+ }
+]

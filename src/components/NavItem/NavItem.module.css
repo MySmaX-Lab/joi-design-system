@@ -1,0 +1,20 @@
+/* JOI Office 사이드바 메뉴 한 줄 — tokens.css 변수만 써요 (예외: 줄 높이 42px) */
+.item {
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-10);
+  block-size: 42px;
+  padding: 0 var(--spacing-12);
+  border-radius: var(--radius-lg);
+  color: var(--text-neutral-secondary);
+  text-decoration: none;
+  font-family: var(--font-family-base);
+  cursor: pointer;
+}
+.item:hover { background: var(--background-neutral-secondary); }
+.item:focus-visible { outline: var(--size-stroke-strong) solid var(--border-focus); outline-offset: var(--spacing-2); }
+.icon { flex: none; display: inline-flex; }
+.label { flex: 1; min-width: 0; font: var(--font-body-lg-regular); }
+.selected, .selected:hover { background: var(--brand-background-secondary); color: var(--brand-text-primary); }
+.selected .label { font: var(--font-body-lg-semibold); }

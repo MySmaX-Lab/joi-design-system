@@ -1,0 +1,9 @@
+/* JOI Office 홈 카드 · 내 업무 — tokens.css 변수만 써요 */
+.card { box-sizing: border-box; display: flex; flex-direction: column; gap: var(--spacing-4); padding: var(--spacing-24); border: var(--size-stroke-default) solid var(--border-neutral-secondary); border-radius: var(--radius-xl); background: var(--background-neutral-primary); }
+.title { box-sizing: border-box; block-size: var(--size-control-sm); margin: 0; padding-bottom: var(--spacing-10); font: var(--font-heading-card); color: var(--text-neutral-primary); }
+.list { display: flex; flex-direction: column; gap: var(--spacing-4); margin: 0; padding: 0; list-style: none; }
+.row { display: flex; align-items: center; gap: var(--spacing-10); padding: var(--spacing-14) 0; border-top: var(--size-stroke-default) solid var(--border-neutral-tertiary); }
+.check { flex: 1; min-width: 0; gap: var(--spacing-10); }
+.done .check { color: var(--text-neutral-tertiary); text-decoration: line-through; }
+.due { flex: none; font: var(--font-body-sm-regular); color: var(--text-neutral-muted); }
+.empty { margin: 0; padding: var(--spacing-14) 0; border-top: var(--size-stroke-default) solid var(--border-neutral-tertiary); font: var(--font-body-md-regular); color: var(--text-neutral-tertiary); }

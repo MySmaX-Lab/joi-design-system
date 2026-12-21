@@ -1,0 +1,20 @@
+/* JOI Office 아바타 — tokens.css 변수만 써요 (예외: xl 44px · 2xl 56px은 맞는 크기 변수가 없어요) */
+.avatar {
+  box-sizing: border-box;
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-full);
+  font-family: var(--font-family-base);
+  user-select: none;
+}
+.brand { background: var(--brand-background-secondary); color: var(--brand-text-primary); }
+.neutral { background: var(--background-neutral-tertiary); color: var(--text-neutral-tertiary); }
+.warning { background: var(--status-warning-background); color: var(--status-warning-text); }
+.sxs { inline-size: var(--size-24); block-size: var(--size-24); font: var(--font-badge); }
+.ssm { inline-size: var(--size-28); block-size: var(--size-28); font: var(--font-caption-semibold); }
+.smd { inline-size: var(--size-control-sm); block-size: var(--size-control-sm); font: var(--font-body-sm-semibold); }
+.slg { inline-size: var(--size-36); block-size: var(--size-36); font: var(--font-body-md-semibold); }
+.sxl { inline-size: 44px; block-size: 44px; font: var(--font-heading-card); }
+.s2xl { inline-size: 56px; block-size: 56px; font: var(--font-heading-modal); }

@@ -1,0 +1,15 @@
+/* JOI Office 요일 고르기 — tokens.css 변수만 써요 (예외: Round 34px) */
+.group { display: flex; gap: var(--spacing-6); font-family: var(--font-family-base); }
+.square .day { flex: 1; min-inline-size: 44px; block-size: var(--size-control-lg); border-radius: var(--radius-md); }
+.round .day { inline-size: 34px; block-size: 34px; border-radius: var(--radius-full); }
+.round { display: inline-flex; }
+.day {
+  box-sizing: border-box; display: inline-flex; align-items: center; justify-content: center; margin: 0; padding: 0;
+  border: var(--size-stroke-default) solid var(--border-neutral-primary); background: var(--background-neutral-primary);
+  font: var(--font-body-md-medium); color: var(--text-neutral-tertiary); cursor: pointer;
+}
+.day:hover:not(:disabled):not(.selected) { background: var(--background-neutral-secondary); border-color: var(--control-border-default); }
+.selected { background: var(--brand-background-secondary); border-color: var(--brand-border-secondary); color: var(--brand-text-primary); }
+.day:focus-visible { outline: var(--size-stroke-strong) solid var(--border-focus); outline-offset: var(--spacing-2); }
+.day:disabled { cursor: default; background: var(--background-neutral-tertiary); border-color: var(--border-neutral-secondary); color: var(--text-neutral-disabled); }
+.selected:disabled { border-color: var(--border-neutral-primary); }

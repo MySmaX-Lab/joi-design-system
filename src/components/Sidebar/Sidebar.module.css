@@ -1,0 +1,18 @@
+/* JOI Office 사이드바 — tokens.css 변수만 써요 (예외: 로고 72×34) */
+.sidebar {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-4);
+  inline-size: var(--size-layout-sidebar);
+  block-size: 100%;
+  padding: var(--spacing-24) var(--spacing-12);
+  background: var(--background-neutral-primary);
+  font-family: var(--font-family-base);
+}
+.logo { padding: 0 0 var(--spacing-32) var(--spacing-10); }
+.logo img { display: block; inline-size: 72px; block-size: auto; }
+.menu { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: var(--spacing-4); }
+.profile { flex: 1; display: flex; flex-direction: column; justify-content: flex-end; align-items: flex-start; gap: var(--spacing-4); padding: 0 var(--spacing-10); }
+.name { padding-top: var(--spacing-6); font: var(--font-body-md-semibold); color: var(--text-neutral-primary); }
+.role { font: var(--font-body-sm-regular); color: var(--text-neutral-tertiary); }

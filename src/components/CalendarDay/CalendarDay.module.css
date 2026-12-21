@@ -1,0 +1,14 @@
+/* JOI Office 월간 달력 날짜 칸 — tokens.css 변수만 써요
+   예외: 칸 최소 높이 94px, 오늘 동그라미 24px, 고른 날 색 #EAF0FF·#6876D6(Figma에 변수 없음 — 질문 목록) */
+.day {
+  box-sizing: border-box; display: flex; flex-direction: column; gap: var(--spacing-4); min-block-size: 94px; padding: var(--spacing-8);
+  border: var(--size-stroke-strong) solid transparent; border-radius: var(--radius-sm); background: var(--background-neutral-secondary); min-width: 0;
+}
+.num { font: var(--font-body-lg-semibold); color: var(--text-neutral-primary); align-self: flex-start; }
+.outside { background: none; }
+.outside .num { color: var(--text-neutral-tertiary); }
+.selected { background: #eaf0ff; border-color: #6876d6; }
+.today .num {
+  display: inline-flex; align-items: center; justify-content: center; inline-size: var(--size-24); block-size: var(--size-24); margin: -1px 0 -1px -4px;
+  border-radius: var(--radius-full); background: var(--brand-background-primary); font: var(--font-body-sm-semibold); color: var(--text-inverse-primary);
+}

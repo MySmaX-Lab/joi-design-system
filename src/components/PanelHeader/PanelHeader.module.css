@@ -1,0 +1,11 @@
+/* JOI Office 패널·창 머리 — tokens.css 변수만 써요
+   닫기 버튼(40)은 제목 줄(28)에 맞춰 위로 6, 오른쪽으로 8 나가 있어요(Figma와 같음) */
+.header { display: flex; align-items: flex-start; justify-content: space-between; gap: var(--spacing-12); font-family: var(--font-family-base); }
+.content { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: var(--spacing-8); }
+.badge { display: flex; }
+.titleRow { display: flex; align-items: center; gap: var(--spacing-8); }
+.logo { display: inline-flex; inline-size: var(--size-20); block-size: var(--size-20); }
+.logo > * { inline-size: 100%; block-size: 100%; }
+.title { margin: 0; font: var(--font-heading-modal); color: var(--text-neutral-primary); }
+.subtitle { margin: 0; font: var(--font-body-md-regular); color: var(--text-neutral-tertiary); }
+.close { margin-block: calc(var(--spacing-6) * -1); margin-inline-end: calc(var(--spacing-8) * -1); }

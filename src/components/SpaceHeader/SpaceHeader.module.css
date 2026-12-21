@@ -1,0 +1,5 @@
+/* JOI Office 공간 상세 머리 — tokens.css 변수만 써요 */
+.header { display: flex; align-items: flex-start; justify-content: space-between; gap: var(--spacing-12); font-family: var(--font-family-base); }
+.text { min-width: 0; display: flex; flex-direction: column; }
+.floor { margin: 0; font: var(--font-body-sm-semibold); color: var(--text-neutral-tertiary); }
+.name { margin: 0; padding-block: var(--spacing-2); font: var(--font-heading-page); color: var(--text-neutral-primary); }

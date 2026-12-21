@@ -1,0 +1,12 @@
+/* JOI Office 연결 키 한 줄 — tokens.css 변수만 써요 (예외: 칸 비율 237·169·262·169·64, Figma 격자) */
+.table { display: flex; flex-direction: column; }
+.row {
+  box-sizing: border-box; display: grid; grid-template-columns: minmax(0, 237fr) minmax(0, 169fr) minmax(0, 262fr) minmax(0, 169fr) 64px; column-gap: var(--spacing-24); align-items: center;
+  min-block-size: calc(var(--size-row-table) + var(--size-stroke-default)); border-bottom: var(--size-stroke-default) solid var(--border-neutral-tertiary); font-family: var(--font-family-base);
+}
+.head { min-block-size: 0; padding-top: var(--spacing-8); padding-bottom: var(--spacing-8); font: var(--font-caption-semibold); color: var(--text-neutral-muted); }
+.name { font: var(--font-body-md-semibold); color: var(--text-neutral-primary); }
+.key { font: var(--font-body-sm-regular); color: var(--text-neutral-secondary); }
+.issued { font: var(--font-body-sm-regular); color: var(--text-neutral-tertiary); }
+.action { display: flex; justify-content: flex-end; }
+.srOnly { position: absolute; inline-size: 1px; block-size: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }

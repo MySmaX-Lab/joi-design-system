@@ -1,0 +1,9 @@
+/* JOI Office 일정 목록 열기·닫기 — tokens.css 변수만 써요 (예외: 38px — Figma 원본 크기) */
+.toggle {
+  box-sizing: border-box; display: inline-flex; align-items: center; justify-content: center; inline-size: 38px; block-size: 38px; margin: 0;
+  padding: 1px var(--spacing-6); border: var(--size-stroke-default) solid var(--border-neutral-secondary); border-radius: var(--radius-md);
+  background: var(--background-neutral-primary); color: var(--text-neutral-secondary); cursor: pointer;
+}
+.toggle:hover:not(.on) { background: var(--background-neutral-secondary); }
+.on { background: var(--brand-background-secondary); border-color: var(--brand-border-secondary); color: var(--brand-text-primary); }
+.toggle:focus-visible { outline: var(--size-stroke-strong) solid var(--border-focus); outline-offset: var(--spacing-2); }

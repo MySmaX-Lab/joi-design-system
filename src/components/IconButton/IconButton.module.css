@@ -1,0 +1,72 @@
+/* JOI Office 아이콘 버튼 — tokens.css 변수만 써요 */
+.iconButton {
+  --ib-size: var(--size-control-md);
+  --ib-icon: var(--size-20);
+  --ib-radius: var(--radius-md);
+  --ib-bg: transparent;
+  --ib-bg-hover: var(--background-neutral-secondary);
+  --ib-bg-pressed: var(--background-neutral-tertiary);
+  --ib-fg: var(--text-neutral-secondary);
+
+  box-sizing: border-box;
+  position: relative;
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: var(--ib-size);
+  height: var(--ib-size);
+  padding: 0;
+  border: 0;
+  border-radius: var(--ib-radius);
+  background: var(--ib-bg);
+  color: var(--ib-fg);
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+.iconButton:hover:not(:disabled) { background: var(--ib-bg-hover); }
+.iconButton:active:not(:disabled) { background: var(--ib-bg-pressed); }
+.iconButton:focus-visible {
+  outline: var(--size-stroke-strong) solid var(--border-focus);
+  outline-offset: var(--spacing-2);
+}
+
+.icon {
+  display: inline-flex;
+  width: var(--ib-icon);
+  height: var(--ib-icon);
+}
+.icon > svg { width: 100%; height: 100%; }
+
+/* 크기 */
+.sm { --ib-size: var(--size-control-sm); --ib-icon: var(--size-16); --ib-radius: var(--radius-sm); }
+.md { --ib-size: var(--size-control-md); --ib-icon: var(--size-20); --ib-radius: var(--radius-md); }
+.lg { --ib-size: var(--size-control-lg); --ib-icon: var(--size-20); --ib-radius: var(--radius-md); }
+.xl { --ib-size: var(--size-control-xl); --ib-icon: var(--size-24); --ib-radius: var(--radius-lg); }
+.round { --ib-radius: var(--radius-full); }
+
+/* 종류 */
+.ghost { --ib-fg: var(--text-neutral-secondary); }
+.secondary {
+  --ib-bg: var(--background-neutral-primary);
+  --ib-fg: var(--text-neutral-primary);
+  border: var(--size-stroke-default) solid var(--border-neutral-primary);
+}
+.primary {
+  --ib-bg: var(--button-primary-default);
+  --ib-bg-hover: var(--button-primary-hover);
+  --ib-bg-pressed: var(--button-primary-pressed);
+  --ib-fg: var(--text-inverse-primary);
+}
+
+/* 비활성 */
+.iconButton:disabled { cursor: not-allowed; }
+.ghost:disabled, .secondary:disabled { --ib-fg: var(--text-neutral-disabled); }
+.primary:disabled { --ib-bg: var(--button-disabled-default); }
+
+/* 숫자 배지: 오른쪽 위로 2px 튀어나오게 (Figma Badge 위치) */
+.badge {
+  position: absolute;
+  top: calc(-1 * var(--spacing-2));
+  right: calc(-1 * var(--spacing-2));
+}

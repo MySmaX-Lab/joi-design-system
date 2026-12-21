@@ -1,0 +1,9 @@
+node_modules/
+dist/
+dist-demo/
+dist-storybook/
+cmp/
+*.tgz
+.DS_Store
+.env
+.env.*

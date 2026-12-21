@@ -1,0 +1,16 @@
+/* JOI Office 공간 일정 한 줄 — tokens.css 변수만 써요 (예외: 지난 일정 50% 흐림)
+   <ul>/<ol> 안에 넣어 써요 */
+.row {
+  box-sizing: content-box; /* 줄 높이 48 + 아래 선 1 = Figma 49 */
+  display: grid;
+  grid-template-columns: 128px minmax(0, 1fr) auto; /* Figma 시간 칸 128 — 크기 변수 없음 */
+  align-items: center;
+  column-gap: var(--spacing-12);
+  min-block-size: var(--size-row-table);
+  border-bottom: var(--size-stroke-default) solid var(--border-neutral-tertiary);
+  font-family: var(--font-family-base);
+  list-style: none;
+}
+.time { font: var(--font-body-sm-semibold); color: var(--text-neutral-tertiary); }
+.title { font: var(--font-body-md-semibold); color: var(--text-neutral-primary); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.badge { display: flex; justify-content: flex-end; }

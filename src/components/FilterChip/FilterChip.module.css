@@ -1,0 +1,15 @@
+/* JOI Office 거르기 칩 — tokens.css 변수만 써요 (예외: 비활성 40%) */
+.chip {
+  box-sizing: border-box; display: inline-flex; align-items: center; gap: var(--spacing-6);
+  block-size: var(--size-control-sm); padding: 0 var(--spacing-12); margin: 0; /* Figma: 테두리가 자리를 차지해요 */
+  border: var(--size-stroke-default) solid var(--border-neutral-primary); border-radius: var(--radius-md);
+  background: var(--background-neutral-primary); font-family: var(--font-family-base); cursor: pointer; white-space: nowrap;
+}
+.label { font: var(--font-body-md-medium); color: var(--text-neutral-secondary); }
+.count { font: var(--font-caption-medium); color: var(--text-neutral-muted); }
+.chip:hover:not(:disabled) { background: var(--background-neutral-secondary); }
+.selected { background: var(--brand-background-secondary); border-color: var(--brand-border-secondary); }
+.selected .label, .selected .count { color: var(--brand-text-primary); }
+.selected:hover:not(:disabled) { background: var(--brand-background-tertiary); border-color: var(--brand-border-primary); }
+.chip:focus-visible { outline: var(--size-stroke-strong) solid var(--border-focus); outline-offset: var(--spacing-2); }
+.chip:disabled { opacity: 0.4; cursor: default; }

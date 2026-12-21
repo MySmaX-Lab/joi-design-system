@@ -1,0 +1,26 @@
+/* JOI Office 캐릭터 — tokens.css 변수만 써요 (예외: 그림 86px, 전체 80×100은 Figma 원본 크기) */
+.mascot {
+  position: relative;
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  inline-size: 80px;
+  block-size: 100px;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+  font-family: var(--font-family-base);
+}
+.img { position: absolute; left: 0; top: -10px; inline-size: 86px; block-size: 86px; object-fit: contain; }
+.name {
+  position: absolute;
+  left: 16px;
+  top: 76px;
+  padding: var(--spacing-2) var(--spacing-12);
+  border-radius: var(--radius-full);
+  background: var(--background-neutral-primary);
+  font: var(--font-body-md-regular);
+  color: var(--text-neutral-primary);
+}
+.mascot:focus-visible { outline: var(--size-stroke-strong) solid var(--border-focus); outline-offset: var(--spacing-2); border-radius: var(--radius-lg); }

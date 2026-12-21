@@ -1,0 +1,13 @@
+/* JOI Office 작은 달력 날짜 칸 — tokens.css 변수만 써요 (예외: 37×36px, 공휴일 빨강 #C2412D — Figma에 변수 없음, 질문 목록) */
+.day {
+  box-sizing: border-box; display: inline-flex; align-items: center; justify-content: center; inline-size: 37px; block-size: var(--size-36); margin: 0;
+  padding: 1px var(--spacing-6); border: var(--size-stroke-default) solid transparent; border-radius: var(--radius-md);
+  background: none; font: var(--font-body-md-medium); color: var(--text-neutral-primary); cursor: pointer;
+}
+.day:hover:not(.selected) { background: var(--background-neutral-secondary); }
+.day:focus-visible { outline: var(--size-stroke-strong) solid var(--border-focus); outline-offset: 1px; }
+.outside { color: var(--text-neutral-disabled); }
+.holiday { color: #c2412d; }
+.selected { background: var(--button-primary-default); border-color: var(--brand-border-primary); font: var(--font-body-md-semibold); color: var(--text-inverse-primary); }
+.today { border-color: var(--brand-border-primary); font: var(--font-body-md-semibold); color: var(--brand-text-primary); }
+.sr { position: absolute; inline-size: 1px; block-size: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }

@@ -1,0 +1,19 @@
+/* JOI Office 공간 요청 한 줄 — tokens.css 변수만 써요
+   예외: 칸 너비 80·136·104·64px, 줄 높이 43px (Figma 격자 칸 크기). 내용 칸만 늘어나요 */
+.row {
+  box-sizing: border-box; display: grid; grid-template-columns: 80px 136px minmax(0, 1fr) 104px 64px; grid-auto-rows: 43px; column-gap: var(--spacing-24); align-items: center;
+  inline-size: 100%; margin: 0; padding: var(--spacing-8) var(--spacing-10); border: 0; border-bottom: var(--size-stroke-default) solid var(--border-neutral-tertiary);
+  background: var(--background-neutral-primary); font-family: var(--font-family-base); text-align: left;
+}
+.clickable { cursor: pointer; }
+.clickable:hover { background: var(--background-neutral-secondary); }
+.clickable:focus-visible { outline: var(--size-stroke-strong) solid var(--border-focus); outline-offset: calc(var(--size-stroke-strong) * -1); }
+.selected { background: var(--brand-background-tertiary); }
+.cell { display: flex; }
+.stack { display: flex; flex-direction: column; gap: var(--spacing-2); min-width: 0; }
+.space { font: var(--font-body-md-semibold); color: var(--text-neutral-primary); }
+.sub { font: var(--font-caption-regular); color: var(--text-neutral-tertiary); }
+.desc { min-width: 0; font: var(--font-body-md-regular); color: var(--text-neutral-primary); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.who { font: var(--font-body-md-regular); color: var(--text-neutral-secondary); }
+.auto { display: inline-flex; align-items: center; gap: var(--spacing-6); font: var(--font-body-md-semibold); color: var(--text-neutral-primary); }
+.time { font: var(--font-body-sm-medium); color: var(--text-neutral-muted); }

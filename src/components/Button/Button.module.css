@@ -1,0 +1,173 @@
+/* JOI Office 버튼 — 값은 모두 tokens.css의 변수만 써요. 숫자를 직접 적지 않아요. */
+
+.button {
+  /* 상태별로 바뀌는 값은 이 지역 변수로만 바꿔요 */
+  --btn-bg: transparent;
+  --btn-bg-hover: transparent;
+  --btn-bg-pressed: transparent;
+  --btn-fg: var(--text-neutral-primary);
+  --btn-border: transparent;
+  --btn-height: var(--size-control-md);
+  --btn-padding-x: var(--spacing-16);
+  --btn-gap: var(--spacing-6);
+  --btn-radius: var(--radius-md);
+  --btn-icon: var(--size-18);
+  --btn-font: var(--font-body-md-semibold);
+
+  box-sizing: border-box;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--btn-gap);
+  height: var(--btn-height);
+  padding: 0 var(--btn-padding-x);
+  border: 0;
+  border-radius: var(--btn-radius);
+  background: var(--btn-bg);
+  color: var(--btn-fg);
+  font: var(--btn-font);
+  white-space: nowrap;
+  cursor: pointer;
+  user-select: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.button:hover:not(:disabled):not([data-loading]) {
+  background: var(--btn-bg-hover);
+}
+.button:active:not(:disabled):not([data-loading]) {
+  background: var(--btn-bg-pressed);
+  color: var(--btn-fg-pressed, var(--btn-fg));
+}
+
+/* Focus: 키보드로 이동했을 때만 2px 파란 링을 2px 띄워서 보여 줘요 (Figma Focus ring) */
+.button:focus-visible {
+  outline: var(--size-stroke-strong) solid var(--border-focus);
+  outline-offset: var(--spacing-2);
+}
+
+.label {
+  display: inline-block;
+}
+
+.icon {
+  display: inline-flex;
+  flex: none;
+  width: var(--btn-icon);
+  height: var(--btn-icon);
+}
+.icon > svg {
+  width: 100%;
+  height: 100%;
+}
+
+/* ── 크기 ─────────────────────────────────────── */
+.sm {
+  --btn-height: var(--size-control-sm);
+  --btn-padding-x: var(--spacing-12);
+  --btn-gap: var(--spacing-4);
+  --btn-radius: var(--radius-sm);
+  --btn-icon: var(--size-16);
+  --btn-font: var(--font-body-sm-semibold);
+}
+.md {
+  --btn-height: var(--size-control-md);
+  --btn-padding-x: var(--spacing-16);
+  --btn-gap: var(--spacing-6);
+  --btn-radius: var(--radius-md);
+  --btn-icon: var(--size-16);
+  --btn-font: var(--font-body-md-semibold);
+}
+.lg {
+  --btn-height: var(--size-control-lg);
+  --btn-padding-x: var(--spacing-16);
+  --btn-gap: var(--spacing-6);
+  --btn-radius: var(--radius-md);
+  --btn-icon: var(--size-18);
+  --btn-font: var(--font-body-md-semibold);
+}
+.xl {
+  --btn-height: var(--size-control-xl);
+  --btn-padding-x: var(--spacing-20);
+  --btn-gap: var(--spacing-8);
+  --btn-radius: var(--radius-lg);
+  --btn-icon: var(--size-20);
+  --btn-font: var(--font-body-lg-semibold);
+}
+
+/* ── 종류 ─────────────────────────────────────── */
+.primary {
+  --btn-bg: var(--button-primary-default);
+  --btn-bg-hover: var(--button-primary-hover);
+  --btn-bg-pressed: var(--button-primary-pressed);
+  --btn-fg: var(--text-inverse-primary);
+}
+.primary.danger {
+  --btn-bg: var(--button-danger-default);
+  --btn-bg-hover: var(--button-danger-hover);
+  --btn-bg-pressed: var(--button-danger-pressed);
+}
+
+.secondary {
+  --btn-bg: var(--background-neutral-primary);
+  --btn-bg-hover: var(--background-neutral-secondary);
+  --btn-bg-pressed: var(--background-neutral-tertiary);
+  --btn-fg: var(--text-neutral-primary);
+  --btn-border: var(--border-neutral-primary);
+  border: var(--size-stroke-default) solid var(--btn-border);
+}
+.secondary.danger {
+  --btn-bg-hover: var(--button-danger-subtle-hover);
+  --btn-bg-pressed: var(--button-danger-subtle-pressed);
+  --btn-fg: var(--status-danger-text);
+  --btn-fg-pressed: var(--button-danger-subtle-text-pressed);
+  --btn-border: var(--status-danger-border);
+}
+
+.ghost {
+  --btn-bg: transparent;
+  --btn-bg-hover: var(--background-neutral-secondary);
+  --btn-bg-pressed: var(--background-neutral-tertiary);
+  --btn-fg: var(--text-neutral-secondary);
+}
+.ghost.danger {
+  --btn-bg-hover: var(--button-danger-subtle-hover);
+  --btn-bg-pressed: var(--button-danger-subtle-pressed);
+  --btn-fg: var(--status-danger-text);
+  --btn-fg-pressed: var(--button-danger-subtle-text-pressed);
+}
+
+/* ── 비활성 ───────────────────────────────────── */
+.button:disabled {
+  cursor: not-allowed;
+}
+.primary:disabled {
+  --btn-bg: var(--button-disabled-default);
+  --btn-fg: var(--text-inverse-primary);
+}
+.secondary:disabled {
+  --btn-bg: var(--background-neutral-primary);
+  --btn-fg: var(--text-neutral-disabled);
+  --btn-border: var(--border-neutral-primary);
+}
+.ghost:disabled {
+  --btn-fg: var(--text-neutral-disabled);
+}
+
+/* ── 로딩 ─────────────────────────────────────── */
+.button[data-loading] {
+  cursor: progress;
+}
+.spinner {
+  animation: btn-spin 0.8s linear infinite;
+}
+@keyframes btn-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .spinner {
+    animation-duration: 2.4s;
+  }
+}

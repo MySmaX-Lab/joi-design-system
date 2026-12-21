@@ -1,0 +1,10 @@
+/* JOI Office 요청 이력 한 줄 — tokens.css 변수만 써요 (예외: 점 10px, 선 2px, 왼쪽 칸 14px)
+   <ol> 안에 넣어 써요 */
+.row { display: grid; grid-template-columns: 14px minmax(0, 1fr); column-gap: var(--spacing-12); list-style: none; font-family: var(--font-family-base); }
+.rail { display: flex; flex-direction: column; align-items: center; }
+.dot { flex: none; inline-size: 10px; block-size: 10px; margin-top: var(--spacing-4); border-radius: var(--radius-full); background: var(--button-disabled-default); }
+.line { flex: 1; inline-size: 2px; background: var(--border-neutral-secondary); }
+.last .line { visibility: hidden; }
+.body { display: flex; flex-direction: column; gap: var(--spacing-2); padding-bottom: var(--spacing-16); }
+.event { font: var(--font-body-md-medium); color: var(--text-neutral-primary); }
+.time { font: var(--font-caption-regular); color: var(--text-neutral-tertiary); }

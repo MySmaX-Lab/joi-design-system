@@ -1,0 +1,4 @@
+/* JOI Office 처리 결과 카드 — tokens.css 변수만 써요 */
+.note { box-sizing: border-box; display: flex; flex-direction: column; gap: var(--spacing-4); padding: var(--spacing-14); border-radius: var(--radius-lg); background: var(--status-success-background); }
+.label { font: var(--font-body-sm-semibold); color: var(--status-success-text); }
+.message { margin: 0; font: var(--font-body-lg-regular); color: var(--text-neutral-primary); }

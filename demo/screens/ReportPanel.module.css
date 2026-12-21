@@ -1,0 +1,6 @@
+/* 문제 알리기 패널 — tokens.css 변수만 써요 (예외: 내용 칸 114px, 취소 버튼 107px — Figma 화면 값) */
+.field { display: flex; flex-direction: column; gap: var(--spacing-8); }
+.label { font: var(--font-body-sm-semibold); color: var(--text-neutral-tertiary); }
+.text { min-block-size: 114px; }
+.cancel { flex: none; inline-size: 107px; }
+.submit { flex: 1; }

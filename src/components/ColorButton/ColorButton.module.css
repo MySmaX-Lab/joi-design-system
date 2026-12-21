@@ -1,0 +1,9 @@
+/* JOI Office 일정 색 버튼 — tokens.css 변수만 써요 (예외: 48×34px) */
+.button {
+  box-sizing: border-box; display: inline-flex; align-items: center; gap: var(--spacing-4); inline-size: 48px; block-size: 34px; margin: 0;
+  padding: 0 var(--spacing-6); border: 0; border-radius: var(--radius-sm); background: none; cursor: pointer;
+}
+.button:hover { background: var(--background-neutral-secondary); }
+.button:focus-visible { outline: var(--size-stroke-strong) solid var(--border-focus); outline-offset: 0; }
+.dot { flex: none; inline-size: var(--size-18); block-size: var(--size-18); border-radius: var(--radius-full); background: var(--brand-background-primary); }
+.chevron { flex: none; color: var(--text-neutral-muted); }

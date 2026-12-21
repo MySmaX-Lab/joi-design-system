@@ -1,0 +1,21 @@
+/* JOI Office 떠 있는 버튼 — tokens.css 변수만 써요 (예외: 크기 46px, 아이콘 22px) */
+.fab {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  inline-size: 46px;
+  block-size: 46px;
+  padding: 0;
+  border: 0;
+  border-radius: var(--radius-xl);
+  background: var(--background-neutral-primary);
+  box-shadow: var(--shadow-md);
+  color: var(--brand-text-primary);
+  cursor: pointer;
+}
+.fab:hover { background: var(--background-neutral-secondary); }
+.fab:focus-visible { outline: var(--size-stroke-strong) solid var(--border-focus); outline-offset: var(--spacing-2); }
+.icon { display: inline-flex; inline-size: 22px; block-size: 22px; }
+.icon > svg { inline-size: 100%; block-size: 100%; }
+/* Figma처럼 16px 아이콘을 키워도 선 굵기는 그대로 */
+.icon :is(path, line, circle, rect, polyline) { vector-effect: non-scaling-stroke; }

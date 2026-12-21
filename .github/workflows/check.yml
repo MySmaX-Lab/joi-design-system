@@ -1,0 +1,16 @@
+# 저장소에 올리면 PR마다 계약 검사를 돌려요 (타입 · oxlint · 계약 · Storybook axe)
+name: check
+on: [pull_request, push]
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.13' }
+      - run: npm ci
+      - run: pip install playwright && python -m playwright install --with-deps chromium
+      - run: npm run check
+        env: { CHROME_PATH: '' }

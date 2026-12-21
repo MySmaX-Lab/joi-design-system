@@ -1,0 +1,16 @@
+/* JOI Office 라디오 — tokens.css 변수만 써요 (예외: 고른 테두리 5px) */
+.wrap { display: inline-flex; align-items: center; gap: var(--spacing-8); font: var(--font-body-md-regular); color: var(--text-neutral-primary); cursor: pointer; }
+.input {
+  -webkit-appearance: none; appearance: none; margin: 0; flex: none;
+  box-sizing: border-box; inline-size: var(--size-18); block-size: var(--size-18);
+  border: var(--size-stroke-default) solid var(--control-border-default);
+  border-radius: var(--radius-full);
+  background: var(--background-neutral-primary);
+  cursor: inherit;
+}
+.wrap:hover .input:not(:checked):not(:disabled) { border-color: var(--control-border-hover); }
+.input:checked { border: 5px solid var(--brand-border-primary); }
+.input:focus-visible { outline: var(--size-stroke-strong) solid var(--border-focus); outline-offset: var(--size-stroke-default); }
+.disabled { cursor: default; color: var(--text-neutral-disabled); }
+.disabled .input:checked { border-color: var(--control-border-default); }
+.disabled .input:not(:checked) { background: var(--background-neutral-tertiary); border-color: var(--border-neutral-secondary); }

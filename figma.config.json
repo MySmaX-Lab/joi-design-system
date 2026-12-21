@@ -1,0 +1,7 @@
+{
+  "codeConnect": {
+    "parser": "react",
+    "include": ["figma/**/*.figma.ts"],
+    "importPaths": { "src/*": "@mysmax-lab/joi-design-system" }
+  }
+}

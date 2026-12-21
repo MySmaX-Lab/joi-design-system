@@ -1,0 +1,5 @@
+/* JOI Office 오른쪽 패널 — tokens.css 변수만 써요 (예외: 패널 너비 420px — Figma 원본) */
+.scrim { position: fixed; inset: 0; z-index: 50; display: flex; justify-content: flex-end; background: var(--background-neutral-overlay); }
+.panel { box-sizing: border-box; display: flex; flex-direction: column; gap: var(--spacing-24); inline-size: 420px; max-inline-size: 100%; block-size: 100%; padding: var(--spacing-28); background: var(--background-neutral-primary); box-shadow: var(--shadow-panel); overflow-y: auto; }
+.body { display: flex; flex-direction: column; gap: var(--spacing-24); }
+.footer { margin-top: auto; display: flex; gap: var(--spacing-8); }

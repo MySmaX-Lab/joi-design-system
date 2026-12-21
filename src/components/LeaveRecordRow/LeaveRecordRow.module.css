@@ -1,0 +1,13 @@
+/* JOI Office 휴가 내역 한 줄 — tokens.css 변수만 써요 (예외: 칸 157·176·64px, Figma 격자) */
+.row {
+  box-sizing: border-box; display: grid; grid-template-columns: 157px 176px minmax(0, 1fr) 64px; column-gap: var(--spacing-24); align-items: center;
+  inline-size: 100%; min-block-size: calc(var(--size-row-table) + var(--size-stroke-default)); margin: 0; padding: var(--spacing-8) var(--spacing-10);
+  border: 0; border-bottom: var(--size-stroke-default) solid var(--border-neutral-tertiary); background: var(--background-neutral-primary); font-family: var(--font-family-base); text-align: left;
+}
+.clickable { cursor: pointer; }
+.clickable:hover { background: var(--background-neutral-secondary); }
+.clickable:focus-visible { outline: var(--size-stroke-strong) solid var(--border-focus); outline-offset: calc(var(--size-stroke-strong) * -1); }
+.name { font: var(--font-body-md-semibold); color: var(--text-neutral-primary); }
+.type { font: var(--font-body-md-regular); color: var(--text-neutral-secondary); }
+.period { display: flex; align-items: center; gap: var(--spacing-8); font: var(--font-body-md-regular); color: var(--text-neutral-primary); }
+.days { font: var(--font-body-md-regular); color: var(--text-neutral-primary); }

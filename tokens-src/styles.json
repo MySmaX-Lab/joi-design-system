@@ -1,0 +1,436 @@
+{
+ "text": [
+  {
+   "name": "display",
+   "desc": "온도 같은 큰 숫자",
+   "family": "Pretendard",
+   "style": "Bold",
+   "size": 34,
+   "lh": {
+    "unit": "PIXELS",
+    "value": 40
+   },
+   "ls": {
+    "unit": "PERCENT",
+    "value": 0
+   },
+   "bound": []
+  },
+  {
+   "name": "heading/page",
+   "desc": "페이지 제목",
+   "family": "Pretendard",
+   "style": "Bold",
+   "size": 26,
+   "lh": {
+    "unit": "PIXELS",
+    "value": 34
+   },
+   "ls": {
+    "unit": "PERCENT",
+    "value": 0
+   },
+   "bound": []
+  },
+  {
+   "name": "heading/modal",
+   "desc": "팝업·상세 창 제목",
+   "family": "Pretendard",
+   "style": "Bold",
+   "size": 20,
+   "lh": {
+    "unit": "PIXELS",
+    "value": 28
+   },
+   "ls": {
+    "unit": "PERCENT",
+    "value": 0
+   },
+   "bound": []
+  },
+  {
+   "name": "heading/card",
+   "desc": "카드 제목",
+   "family": "Pretendard",
+   "style": "Bold",
+   "size": 18,
+   "lh": {
+    "unit": "PIXELS",
+    "value": 26
+   },
+   "ls": {
+    "unit": "PERCENT",
+    "value": 0
+   },
+   "bound": []
+  },
+  {
+   "name": "heading/section",
+   "desc": "섹션 제목",
+   "family": "Pretendard",
+   "style": "Bold",
+   "size": 16,
+   "lh": {
+    "unit": "PIXELS",
+    "value": 24
+   },
+   "ls": {
+    "unit": "PERCENT",
+    "value": 0
+   },
+   "bound": []
+  },
+  {
+   "name": "body/lg/regular",
+   "desc": "목록 항목, 일정 제목",
+   "family": "Pretendard",
+   "style": "Regular",
+   "size": 15,
+   "lh": {
+    "unit": "PIXELS",
+    "value": 22
+   },
+   "ls": {
+    "unit": "PERCENT",
+    "value": 0
+   },
+   "bound": []
+  },
+  {
+   "name": "body/lg/medium",
+   "desc": "",
+   "family": "Pretendard",
+   "style": "Medium",
+   "size": 15,
+   "lh": {
+    "unit": "PIXELS",
+    "value": 22
+   },
+   "ls": {
+    "unit": "PERCENT",
+    "value": 0
+   },
+   "bound": []
+  },
+  {
+   "name": "body/lg/semibold",
+   "desc": "",
+   "family": "Pretendard",
+   "style": "SemiBold",
+   "size": 15,
+   "lh": {
+    "unit": "PIXELS",
+    "value": 22
+   },
+   "ls": {
+    "unit": "PERCENT",
+    "value": 0
+   },
+   "bound": []
+  },
+  {
+   "name": "body/md/regular",
+   "desc": "본문, 라벨, 입력값, 버튼",
+   "family": "Pretendard",
+   "style": "Regular",
+   "size": 14,
+   "lh": {
+    "unit": "PIXELS",
+    "value": 20
+   },
+   "ls": {
+    "unit": "PERCENT",
+    "value": 0
+   },
+   "bound": []
+  },
+  {
+   "name": "body/md/medium",
+   "desc": "",
+   "family": "Pretendard",
+   "style": "Medium",
+   "size": 14,
+   "lh": {
+    "unit": "PIXELS",
+    "value": 20
+   },
+   "ls": {
+    "unit": "PERCENT",
+    "value": 0
+   },
+   "bound": []
+  },
+  {
+   "name": "body/md/semibold",
+   "desc": "",
+   "family": "Pretendard",
+   "style": "SemiBold",
+   "size": 14,
+   "lh": {
+    "unit": "PIXELS",
+    "value": 20
+   },
+   "ls": {
+    "unit": "PERCENT",
+    "value": 0
+   },
+   "bound": []
+  },
+  {
+   "name": "body/sm/regular",
+   "desc": "보조 정보, 작은 버튼, 표 셀",
+   "family": "Pretendard",
+   "style": "Regular",
+   "size": 13,
+   "lh": {
+    "unit": "PIXELS",
+    "value": 18
+   },
+   "ls": {
+    "unit": "PERCENT",
+    "value": 0
+   },
+   "bound": []
+  },
+  {
+   "name": "body/sm/medium",
+   "desc": "",
+   "family": "Pretendard",
+   "style": "Medium",
+   "size": 13,
+   "lh": {
+    "unit": "PIXELS",
+    "value": 18
+   },
+   "ls": {
+    "unit": "PERCENT",
+    "value": 0
+   },
+   "bound": []
+  },
+  {
+   "name": "body/sm/semibold",
+   "desc": "",
+   "family": "Pretendard",
+   "style": "SemiBold",
+   "size": 13,
+   "lh": {
+    "unit": "PIXELS",
+    "value": 18
+   },
+   "ls": {
+    "unit": "PERCENT",
+    "value": 0
+   },
+   "bound": []
+  },
+  {
+   "name": "caption/regular",
+   "desc": "시간, 도움말, 상태 뱃지",
+   "family": "Pretendard",
+   "style": "Regular",
+   "size": 12,
+   "lh": {
+    "unit": "PIXELS",
+    "value": 18
+   },
+   "ls": {
+    "unit": "PERCENT",
+    "value": 0
+   },
+   "bound": []
+  },
+  {
+   "name": "caption/medium",
+   "desc": "",
+   "family": "Pretendard",
+   "style": "Medium",
+   "size": 12,
+   "lh": {
+    "unit": "PIXELS",
+    "value": 18
+   },
+   "ls": {
+    "unit": "PERCENT",
+    "value": 0
+   },
+   "bound": []
+  },
+  {
+   "name": "caption/semibold",
+   "desc": "",
+   "family": "Pretendard",
+   "style": "SemiBold",
+   "size": 12,
+   "lh": {
+    "unit": "PIXELS",
+    "value": 18
+   },
+   "ls": {
+    "unit": "PERCENT",
+    "value": 0
+   },
+   "bound": []
+  },
+  {
+   "name": "badge",
+   "desc": "숫자 뱃지, 사이드바 표시",
+   "family": "Pretendard",
+   "style": "SemiBold",
+   "size": 11,
+   "lh": {
+    "unit": "PIXELS",
+    "value": 16
+   },
+   "ls": {
+    "unit": "PERCENT",
+    "value": 0
+   },
+   "bound": []
+  },
+  {
+   "name": "body/xl/semibold",
+   "desc": "큰 숫자 값 (Stepper Inline의 온도 등)",
+   "family": "Pretendard",
+   "style": "SemiBold",
+   "size": 18,
+   "lh": {
+    "unit": "PIXELS",
+    "value": 24
+   },
+   "ls": {
+    "unit": "PERCENT",
+    "value": 0
+   },
+   "bound": []
+  }
+ ],
+ "effect": [
+  {
+   "name": "shadow/xs",
+   "desc": "선택된 탭·세그먼트, 토글 손잡이",
+   "effects": [
+    {
+     "type": "DROP_SHADOW",
+     "color": {
+      "r": 0.07450980693101883,
+      "g": 0.10980392247438431,
+      "b": 0.16078431904315948,
+      "a": 0.11999999731779099
+     },
+     "x": 0,
+     "y": 1,
+     "blur": 3,
+     "spread": 0,
+     "visible": true,
+     "bound": []
+    }
+   ]
+  },
+  {
+   "name": "shadow/sm",
+   "desc": "카드",
+   "effects": [
+    {
+     "type": "DROP_SHADOW",
+     "color": {
+      "r": 0.07450980693101883,
+      "g": 0.10980392247438431,
+      "b": 0.16078431904315948,
+      "a": 0.03999999910593033
+     },
+     "x": 0,
+     "y": 4,
+     "blur": 20,
+     "spread": 0,
+     "visible": true,
+     "bound": []
+    }
+   ]
+  },
+  {
+   "name": "shadow/md",
+   "desc": "떠 있는 버튼",
+   "effects": [
+    {
+     "type": "DROP_SHADOW",
+     "color": {
+      "r": 0.07450980693101883,
+      "g": 0.10980392247438431,
+      "b": 0.16078431904315948,
+      "a": 0.10000000149011612
+     },
+     "x": 0,
+     "y": 6,
+     "blur": 16,
+     "spread": 0,
+     "visible": true,
+     "bound": []
+    }
+   ]
+  },
+  {
+   "name": "shadow/lg",
+   "desc": "드롭다운, 목록 팝오버, 스낵바",
+   "effects": [
+    {
+     "type": "DROP_SHADOW",
+     "color": {
+      "r": 0.07450980693101883,
+      "g": 0.10980392247438431,
+      "b": 0.16078431904315948,
+      "a": 0.14000000059604645
+     },
+     "x": 0,
+     "y": 12,
+     "blur": 32,
+     "spread": 0,
+     "visible": true,
+     "bound": []
+    }
+   ]
+  },
+  {
+   "name": "shadow/xl",
+   "desc": "팝업, 설정 창",
+   "effects": [
+    {
+     "type": "DROP_SHADOW",
+     "color": {
+      "r": 0.07450980693101883,
+      "g": 0.10980392247438431,
+      "b": 0.16078431904315948,
+      "a": 0.2199999988079071
+     },
+     "x": 0,
+     "y": 24,
+     "blur": 60,
+     "spread": 0,
+     "visible": true,
+     "bound": []
+    }
+   ]
+  },
+  {
+   "name": "shadow/panel",
+   "desc": "오른쪽에서 열리는 패널",
+   "effects": [
+    {
+     "type": "DROP_SHADOW",
+     "color": {
+      "r": 0.07450980693101883,
+      "g": 0.10980392247438431,
+      "b": 0.16078431904315948,
+      "a": 0.14000000059604645
+     },
+     "x": -12,
+     "y": 0,
+     "blur": 40,
+     "spread": 0,
+     "visible": true,
+     "bound": []
+    }
+   ]
+  }
+ ]
+}

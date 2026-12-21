@@ -1,0 +1,21 @@
+/* JOI Office 넣은 값 칩 — tokens.css 변수만 써요 (예외: 비활성 40%) */
+.chip {
+  box-sizing: border-box; display: inline-flex; align-items: center; gap: var(--spacing-4);
+  block-size: var(--size-control-sm); padding: 0 var(--spacing-12); margin: 0; /* Figma: 테두리가 자리를 차지해요 */
+  border: 0; border-radius: var(--radius-full);
+  font-family: var(--font-family-base); white-space: nowrap;
+}
+.removable { padding-right: var(--spacing-4); }
+.label { font: var(--font-body-sm-semibold); }
+.detail { font: var(--font-caption-medium); color: var(--text-neutral-tertiary); }
+.brand { background: var(--brand-background-secondary); color: var(--brand-text-primary); }
+.brand:hover:not(.disabled) { background: var(--brand-background-tertiary); }
+.neutral { background: var(--background-neutral-secondary); border: var(--size-stroke-default) solid var(--border-neutral-secondary); color: var(--text-neutral-primary); }
+.neutral:hover:not(.disabled) { background: var(--background-neutral-tertiary); }
+.add { background: var(--background-neutral-primary); border: var(--size-stroke-default) dashed var(--brand-border-secondary); color: var(--brand-text-primary); cursor: pointer; }
+.add:hover:not(:disabled) { background: var(--brand-background-secondary); }
+.add:focus-visible, .remove:focus-visible { outline: var(--size-stroke-strong) solid var(--border-focus); outline-offset: var(--spacing-2); }
+.remove { display: inline-flex; align-items: center; justify-content: center; inline-size: var(--size-24); block-size: var(--size-24); margin: 0; padding: 0; border: 0; border-radius: var(--radius-full); background: none; color: var(--text-neutral-muted); cursor: pointer; }
+.remove:hover:not(:disabled) { background: rgb(0 0 0 / 0.06); } /* Figma에 변수 없음: × 버튼 눌림 영역 표시 */
+.disabled { opacity: 0.4; }
+.disabled .remove, .add:disabled { cursor: default; }

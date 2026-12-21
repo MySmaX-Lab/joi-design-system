@@ -1,0 +1,21 @@
+/* JOI Office 탭 — tokens.css 변수만 써요 (예외: 밑줄 탭 높이 42px) */
+.list { display: flex; font-family: var(--font-family-base); }
+.tab { display: inline-flex; align-items: center; gap: var(--spacing-6); margin: 0; border: 0; background: none; cursor: pointer; white-space: nowrap; }
+.tab:disabled { cursor: default; }
+.tab:focus-visible { outline: var(--size-stroke-strong) solid var(--border-focus); outline-offset: var(--spacing-2); border-radius: var(--radius-xs); }
+
+/* Underline */
+.underline { gap: var(--spacing-24); box-shadow: inset 0 calc(var(--size-stroke-default) * -1) 0 var(--border-neutral-secondary); }
+.underline .tab { box-sizing: border-box; block-size: 42px; padding: 0 var(--spacing-2); border-bottom: var(--size-stroke-strong) solid transparent; color: var(--text-neutral-muted); }
+.underline .label { font: var(--font-heading-section); }
+.underline .tab:hover:not(:disabled) { color: var(--text-neutral-secondary); border-bottom-color: var(--border-neutral-primary); }
+.underline .selected, .underline .selected:hover:not(:disabled) { color: var(--brand-text-primary); border-bottom-color: var(--brand-border-primary); }
+.underline .tab:disabled { color: var(--text-neutral-disabled); }
+
+/* Pill */
+.pill { display: inline-flex; gap: var(--spacing-4); padding: var(--spacing-4); border: var(--size-stroke-default) solid var(--border-neutral-tertiary); border-radius: var(--radius-xl); background: var(--background-neutral-primary); }
+.pill .tab { box-sizing: border-box; block-size: var(--size-control-lg); padding: 0 var(--spacing-20); border: var(--size-stroke-default) solid transparent; border-radius: var(--radius-md); color: var(--text-neutral-secondary); }
+.pill .label { font: var(--font-body-lg-semibold); }
+.pill .tab:hover:not(:disabled) { background: var(--background-neutral-secondary); }
+.pill .selected, .pill .selected:hover:not(:disabled) { background: var(--brand-background-secondary); border-color: var(--brand-border-secondary); color: var(--brand-text-primary); }
+.pill .tab:disabled { color: var(--text-neutral-disabled); }

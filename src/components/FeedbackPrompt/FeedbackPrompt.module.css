@@ -1,0 +1,16 @@
+/* JOI Office 온도 의견 배너 — tokens.css 변수만 써요 */
+.prompt {
+  box-sizing: border-box;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--spacing-14);
+  padding: var(--spacing-14) var(--spacing-16);
+  border-radius: var(--radius-lg);
+  background: var(--background-neutral-tertiary);
+  font-family: var(--font-family-base);
+}
+.text { flex: 1 1 200px; min-width: 0; display: flex; flex-direction: column; gap: var(--spacing-2); }
+.title { margin: 0; font: var(--font-body-lg-semibold); color: var(--text-neutral-primary); }
+.desc { margin: 0; font: var(--font-caption-regular); color: var(--text-neutral-tertiary); }
+.actions { display: flex; gap: var(--spacing-6); }
