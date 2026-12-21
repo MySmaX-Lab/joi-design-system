@@ -14,6 +14,9 @@ for ic in sorted(data['icons'], key=lambda x: x['name']):
     vb = re.search(r'viewBox="([^"]+)"', svg).group(1)
     inner = re.search(r'<svg[^>]*>(.*)</svg>', svg, re.S).group(1).strip()
     if re.search(r'#(?!3B4A5E)[0-9A-Fa-f]{6}', inner): sys.exit(f"unexpected color in {ic['name']}")
+    # Figma에서 색 변수가 풀리지 않은 채 내보내지면 black/white 같은 이름 색이 와요. 그대로 두면 아이콘 색이 안 바뀌어요.
+    bad = re.search(r'(?:fill|stroke)="(?!none"|#3B4A5E"|url\()([^"]+)"', re.sub(r'<(clipPath|mask)\b.*?</\1>', '', inner, flags=re.S))
+    if bad: sys.exit(f"{ic['name']}: 아이콘 색이 '{bad.group(1)}'로 내보내졌어요. Figma에서 색 변수(#3B4A5E)를 다시 연결해 주세요.")
     inner = inner.replace('"#3B4A5E"', '"currentColor"')
     inner = re.sub(r'\s([a-z]+(?:-[a-z]+)+)=', lambda m: ' ' + camel(m.group(1)) + '=', inner)
     inner = re.sub(r'\n\s*', ' ', inner)

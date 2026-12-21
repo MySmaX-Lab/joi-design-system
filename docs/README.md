@@ -158,6 +158,6 @@
 | `npm run check:contract` | 폴더마다 index·CSS·계약 문서·이야기가 있는지, 숫자 색에 이유 주석이 있는지, 없는 토큰을 쓰지 않는지, 화면에서 기본 요소를 직접 쓰지 않는지 |
 | `npm run storybook` | 컴포넌트 전시장 (상태별 이야기 83개, 접근성 패널) |
 | `npm run sync:tokens` | Figma에서 내보낸 `tokens-src/figma-export.json`(scripts/figma/export-tokens.js로 만듦) → tokens.css 다시 만들고 Figma 값과 비교 |
-| `npm run sync:icons` | Figma REST API로 Icon/* SVG를 받아 icons.tsx 다시 만들기 (`FIGMA_TOKEN` 필요) |
+| `npm run sync:icons` | Figma REST API(file nodes + images, 게시 불필요)로 Icon/* · Logo/* SVG를 받아 icons.tsx 다시 만들기 (`FIGMA_TOKEN`, file_content:read). 토큰 없이: `--from <export-icons.js 결과>`. 매주 자동 PR: `.github/workflows/sync-icons.yml` |
 | `npm run build:lib` | 라이브러리 묶음(dist/: ESM + style.css + 타입) |
 | `npx figma connect parse` | Code Connect 템플릿(figma/*.figma.ts) 문법 확인 |

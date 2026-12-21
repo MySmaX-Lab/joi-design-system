@@ -7,3 +7,4 @@ cmp/
 .DS_Store
 .env
 .env.*
+tokens-src/figma-icons-export.json

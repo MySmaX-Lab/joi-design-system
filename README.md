@@ -5,7 +5,7 @@ JOI Office 디자인 시스템을 React 코드로 옮긴 저장소예요. 패키
 | 들어 있는 것 | Figma | 상태 |
 |---|---|---|
 | 디자인 토큰 `tokens.css` (133개 + 글자 19 · 그림자 6) | 변수·글자 스타일·그림자 스타일 | ✅ `npm run sync:tokens`로 다시 만들어요 |
-| 아이콘 (`IconPlus` 등 + `LogoSlack`) | Components 페이지 `Icon/*` · `Logo/*` | ✅ `npm run sync:icons` |
+| 아이콘 (`IconPlus` 등 + `LogoSlack`) | Components 페이지 `Icon/*` · `Logo/*` | ✅ `npm run sync:icons` · 매주 자동 PR (`.github/workflows/sync-icons.yml`) |
 | 컴포넌트 59개 | Components 페이지 | ✅ 목록: [docs/README.md](docs/README.md) |
 | 화면 조립 예시: 공간 탭 1-x ~ 5-x | 공간 요청과 제어 | ✅ `demo/screens/` · [docs/screens/space.md](docs/screens/space.md) |
 | Storybook (이야기 83개, axe 접근성 검사) | — | ✅ `npm run storybook` |
@@ -34,7 +34,23 @@ demo/                   상태별 확인 페이지 + 화면 조립 예시
 | `npm run check` | 타입 · oxlint · 계약 검사 · 접근성 검사 (PR마다 `.github/workflows/check.yml`) |
 | `npm run build:lib` | 배포용 묶음 dist/ |
 | `npm run release:patch` | 검사 통과 후 버전 올리기 (CHANGELOG.md에 적어 주세요) |
-| `npm run sync:tokens` · `npm run sync:icons` | Figma 값·아이콘을 코드로 옮기기 (아이콘은 `FIGMA_TOKEN` 필요) |
+| `npm run sync:tokens` · `npm run sync:icons` | Figma 값·아이콘을 코드로 옮기기 (아이콘은 `FIGMA_TOKEN` 필요, 토큰 없이는 `--from` 길 — 아래 '아이콘 자동 갱신') |
+
+## 아이콘 자동 갱신
+
+Figma Components 페이지의 `Icon/*` · `Logo/*`를 고치면 코드(`src/icons/icons.tsx`)로 가져오는 길이 세 가지예요.
+
+| 길 | 누가 | 필요한 것 |
+|---|---|---|
+| GitHub Actions **"아이콘 가져오기"** — 매주 월요일 10:17(한국 시간) 저절로, 또는 Actions 탭 → Run workflow | 자동 | 저장소 시크릿 `FIGMA_TOKEN` |
+| `FIGMA_TOKEN=… npm run sync:icons` | 개발자 | Figma 개인 액세스 토큰 |
+| Claude가 Figma MCP로 `scripts/figma/export-icons.js` 실행 → `python3 scripts/sync-icons.py --from <결과 JSON>` | Claude | 토큰 없음 |
+
+- 바뀐 아이콘이 있을 때만 `icons/sync` 브랜치에 올리고 PR을 열어요. 사람이 확인하고 합쳐요(main에 바로 넣지 않아요).
+- 토큰 만들기: Figma → Settings → Security → Personal access tokens → 권한 **File content: Read only**(`file_content:read`) 하나. 라이브러리 게시는 필요 없어요.
+- 토큰 넣기: GitHub 저장소 → Settings → Secrets and variables → Actions → New repository secret → 이름 `FIGMA_TOKEN`. (채팅·코드에 붙여 넣지 마세요)
+- PR이 자동으로 안 열리면: Settings → Actions → General → "Allow GitHub Actions to create and approve pull requests"를 켜요. 꺼져 있어도 `icons/sync` 브랜치는 올라가요.
+- 아이콘 색이 색 변수(#3B4A5E) 대신 black 같은 값으로 나오면 생성을 멈추고 어떤 아이콘인지 알려 줘요. Figma에서 색 변수를 다시 연결하면 돼요.
 
 ## 앱에서 설치해 쓰는 법 (개발자)
 

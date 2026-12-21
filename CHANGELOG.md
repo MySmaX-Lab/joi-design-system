@@ -3,6 +3,13 @@
 버전은 [유의적 버전(SemVer)](https://semver.org/lang/ko/)을 따라요: 부서지는 변경은 MAJOR, 기능 추가는 MINOR, 고침은 PATCH.
 1.0.0 전(0.x)에는 MINOR에서도 prop 이름이 바뀔 수 있어요.
 
+## 다음 버전 (아직 내보내지 않음)
+- 고침: `npm run sync:icons`가 게시된 컴포넌트만 주는 API를 써서 게시 전 파일에선 아이콘을 못 받던 문제 → file nodes API로 바꿈. 토큰 없이 `--from` 길 추가
+- 추가: GitHub Actions "아이콘 가져오기"(매주 + 버튼), 바뀌면 PR
+- 고침: 아이콘 생성기가 black 같은 이름 색을 걸러요
+- 아이콘: Figma 원본에서 다시 만듦(`IconSensor` 선 경로 표기만 바뀜, 모양 같음)
+- Figma 쪽: 컴포넌트 69개(세트)에 GitHub 계약 문서 링크와 `import` 한 줄 설명 추가
+
 ## 0.2.0 — 2026-12-21
 - 추가: `DeviceCard` `state="error"` (응답 없음 — 빨간 아이콘 칸·상태 글자, Figma `Row/Device` State=Error)
 - 추가: 토큰 `--background-neutral-hover` (회색 바탕 버튼 마우스 올림)

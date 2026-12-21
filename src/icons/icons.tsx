@@ -298,7 +298,7 @@ export function IconSend({ size = 16, ...props }: IconProps) {
 export function IconSensor({ size = 16, ...props }: IconProps) {
   return (
     <svg width={size} height={size} viewBox="0 0 16 16" fill="none" aria-hidden="true" focusable="false" {...props}>
-      <circle cx="8" cy="8" r="1.333" fill="currentColor"/><path transform="translate(1.506 3.4)" d="M 3.894 2 C 3.551 2.341 3.279 2.746 3.094 3.192 C 2.908 3.638 2.813 4.117 2.813 4.6 C 2.813 5.083 2.908 5.562 3.094 6.008 C 3.279 6.454 3.551 6.859 3.894 7.2 M 9.094 2 C 9.437 2.341 9.708 2.746 9.894 3.192 C 10.08 3.638 10.175 4.117 10.175 4.6 C 10.175 5.083 10.08 5.562 9.894 6.008 C 9.708 6.454 9.437 6.859 9.094 7.2 M 1.894 0 C 0.681 1.224 0 2.877 0 4.6 C 0 6.323 0.681 7.976 1.894 9.2 M 11.094 0 C 12.307 1.224 12.988 2.877 12.988 4.6 C 12.988 6.323 12.307 7.976 11.094 9.2" strokeWidth="1.6" strokeLinecap="round" stroke="currentColor"/>
+      <path d="M8.00002 9.33333C8.7364 9.33333 9.33335 8.73638 9.33335 8C9.33335 7.26362 8.7364 6.66666 8.00002 6.66666C7.26364 6.66666 6.66669 7.26362 6.66669 8C6.66669 8.73638 7.26364 9.33333 8.00002 9.33333Z" fill="currentColor"/> <path d="M5.39999 5.4C5.05733 5.74075 4.7854 6.14587 4.59984 6.59207C4.41428 7.03827 4.31875 7.51675 4.31875 8C4.31875 8.48325 4.41428 8.96173 4.59984 9.40793C4.7854 9.85413 5.05733 10.2593 5.39999 10.6M10.6 5.4C10.9427 5.74075 11.2146 6.14587 11.4001 6.59207C11.5857 7.03827 11.6812 7.51675 11.6812 8C11.6812 8.48325 11.5857 8.96173 11.4001 9.40793C11.2146 9.85413 10.9427 10.2593 10.6 10.6M3.39999 3.4C2.1868 4.6236 1.5061 6.27692 1.5061 8C1.5061 9.72309 2.1868 11.3764 3.39999 12.6M12.6 3.4C13.8132 4.6236 14.4939 6.27692 14.4939 8C14.4939 9.72309 13.8132 11.3764 12.6 12.6" strokeWidth="1.6" strokeLinecap="round" stroke="currentColor"/>
     </svg>
   );
 }
@@ -316,7 +316,7 @@ export function IconSettings({ size = 16, ...props }: IconProps) {
 export function IconSidebar({ size = 18, ...props }: IconProps) {
   return (
     <svg width={size} height={size} viewBox="0 0 18 18" fill="none" aria-hidden="true" focusable="false" {...props}>
-      <path d="M4.125 3H13.875C14.9105 3 15.75 3.83947 15.75 4.875V13.125C15.75 14.1605 14.9105 15 13.875 15H4.125C3.08947 15 2.25 14.1605 2.25 13.125V4.875C2.25 3.83947 3.08947 3 4.125 3Z" strokeWidth="1.35" strokeLinecap="round" strokeLinejoin="round" stroke="currentColor"/><path d="M11.25 3V15" strokeWidth="1.35" strokeLinecap="round" strokeLinejoin="round" stroke="currentColor"/><path d="M13.125 6.375H13.875M13.125 8.625H13.875M13.125 10.875H13.875" strokeWidth="1.35" strokeLinecap="round" strokeLinejoin="round" stroke="currentColor"/>
+      <path d="M4.125 3H13.875C14.9105 3 15.75 3.83947 15.75 4.875V13.125C15.75 14.1605 14.9105 15 13.875 15H4.125C3.08947 15 2.25 14.1605 2.25 13.125V4.875C2.25 3.83947 3.08947 3 4.125 3Z" strokeWidth="1.35" strokeLinecap="round" strokeLinejoin="round" stroke="currentColor"/> <path d="M11.25 3V15" strokeWidth="1.35" strokeLinecap="round" strokeLinejoin="round" stroke="currentColor"/> <path d="M13.125 6.375H13.875M13.125 8.625H13.875M13.125 10.875H13.875" strokeWidth="1.35" strokeLinecap="round" strokeLinejoin="round" stroke="currentColor"/>
     </svg>
   );
 }
