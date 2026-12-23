@@ -79,8 +79,9 @@ import type { ButtonProps, ButtonVariant, ButtonSize } from './ui';
 2. `danger`는 되돌릴 수 없는 동작에만 써요. `variant="primary" danger`(빨강 채움)는 **확인 창의 최종 버튼에만** 써요. 목록 안 삭제는 `variant="secondary" danger` 또는 `variant="ghost" danger`.
 3. 로딩 중에는 글자를 "…하는 중"으로 바꿔요. 예: `기기 켜는 중`. 같은 버튼이 그 자리에서 로딩으로 바뀌어야 해요(다른 버튼으로 바꾸지 않음).
 4. `size="xl"`은 창·페이지의 주 버튼에만 써요.
-5. 다른 화면으로 **이동**하는 것은 버튼이 아니라 링크(`<a>`)예요. Button은 **동작**(저장, 시작, 삭제)에 써요.
+5. 다른 화면으로 **이동**하는 것은 버튼이 아니라 [`Link`](Link.md)예요. Button은 **동작**(저장, 시작, 삭제)에 써요.
 6. 글자 없이 아이콘만 있는 버튼은 Button이 아니라 `IconButton`을 써요.
+7. 콘텐츠 가장자리(패널 · 카드의 왼쪽 선)에 붙는 자리에는 Ghost Button을 두지 않아요. 바탕이 안 보여도 좌우 여백(sm 12px)이 있어서 글자가 안으로 밀려 정렬이 어긋나 보여요. 이동이면 `Link`, 동작이면 가장자리에서 떨어진 자리(오른쪽 끝 · 버튼 줄)에 둬요.
 
 ---
 
@@ -151,7 +152,8 @@ grep -rnE "#[0-9a-fA-F]{3,8}\b|rgb\(" src --include=*.css --include=*.tsx | grep
 | `<div onClick={save}>저장</div>` | 키보드로 누를 수 없고 화면 낭독기가 버튼으로 읽지 않아요. | `<Button onClick={save}>저장</Button>` |
 | `<Button><IconClose /></Button>` | 글자 없는 버튼은 이름이 없어서 화면 낭독기가 "버튼"이라고만 읽어요. | `<IconButton icon={<IconClose />} label="닫기" />` |
 | `<Button disabled><Spinner />켜는 중</Button>` | 직접 만든 로딩은 포커스가 사라지고 회색으로 보여요. | `<Button loading>기기 켜는 중</Button>` |
-| `<a href="/schedule"><Button>전체 일정</Button></a>` | 링크 안에 버튼이 들어가 키보드·낭독기 동작이 꼬여요. | 이동이면 링크 스타일 컴포넌트(추가 예정)를 써요. |
+| `<a href="/schedule"><Button>전체 일정</Button></a>` | 링크 안에 버튼이 들어가 키보드·낭독기 동작이 꼬여요. | 이동이면 [`Link`](Link.md)를 써요. |
+| 패널 왼쪽 위 "‹ 목록으로"를 Ghost Button으로 만듦 | 버튼 여백 12px만큼 글자가 안으로 밀려 제목 · 정보 행과 왼쪽 선이 어긋나요. | [`Link`](Link.md) |
 | 한 화면에 `variant="primary"` 여러 개 | 무엇을 먼저 할지 알 수 없어요. | 주 동작 하나만 primary, 나머지는 secondary·ghost |
 
 ---

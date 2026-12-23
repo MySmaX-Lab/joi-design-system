@@ -1,0 +1,12 @@
+/* JOI Office 글자 링크 — tokens.css 변수만 써요. 안쪽 여백 0 (콘텐츠 선 정렬) */
+.link {
+  display: inline-flex; align-items: center; gap: var(--spacing-2); margin: 0; padding: 0; border: 0; border-radius: var(--radius-xs);
+  background: none; font: var(--font-body-sm-semibold); color: var(--text-neutral-secondary); text-decoration: none; cursor: pointer;
+}
+.link:hover { color: var(--text-neutral-primary); }
+.link:hover .label { text-decoration: underline; text-underline-offset: 2px; }
+.link:focus-visible { outline: var(--size-stroke-strong) solid var(--border-focus); outline-offset: var(--size-stroke-strong); }
+.brand, .brand:hover { color: var(--brand-text-primary); }
+.icon { display: inline-flex; flex: none; inline-size: var(--size-16); block-size: var(--size-16); }
+.icon > svg { inline-size: 100%; block-size: 100%; }
+.label { min-width: 0; }

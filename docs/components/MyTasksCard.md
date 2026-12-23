@@ -54,7 +54,7 @@ import type { MyTasksCardProps } from './ui';
 | 항목 | 요구사항 | 지금 상태 |
 |---|---|---|
 | 체크 | Checkbox(라벨=업무 이름) | ✅ |
-| 마감 글자 | 4.5:1 | ❌ muted 3.77 |
+| 마감 글자 | 4.5:1 | ❌ muted 3.77 — 캡션 아님(14px 이상·머리 글자): tertiary로 바꿀 것 |
 
 ## 9. 알려진 문제와 할 일
 

@@ -56,7 +56,7 @@ import type { ApiKeyRowProps } from './ui';
 |---|---|---|
 | 표 | role=table/row/cell/columnheader | ✅ |
 | 폐기 버튼 이름 | '{키 이름} 키 폐기' | ✅ |
-| 머리 글자 | 4.5:1 | ❌ muted 3.77 — 질문 4번 |
+| 머리 글자 | 4.5:1 | ❌ muted 3.77 — 캡션 아님(14px 이상·머리 글자): tertiary로 바꿀 것 |
 
 ## 9. 알려진 문제와 할 일
 

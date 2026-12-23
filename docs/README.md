@@ -34,6 +34,7 @@
 |---|---|
 | Button | [components/Button.md](components/Button.md) |
 | IconButton | [components/IconButton.md](components/IconButton.md) |
+| Link | [components/Link.md](components/Link.md) |
 | FloatingButton | [components/FloatingButton.md](components/FloatingButton.md) |
 | Badge | [components/Badge.md](components/Badge.md) |
 | CountBadge | [components/CountBadge.md](components/CountBadge.md) |
@@ -96,6 +97,9 @@
 |---|---|
 | CalendarDay | [components/CalendarDay.md](components/CalendarDay.md) |
 | CalendarEvent | [components/CalendarEvent.md](components/CalendarEvent.md) |
+| CalendarTodo | [components/CalendarTodo.md](components/CalendarTodo.md) |
+| CalendarTimeBlock | [components/CalendarTimeBlock.md](components/CalendarTimeBlock.md) |
+| PanelTodo | [components/PanelTodo.md](components/PanelTodo.md) |
 | DatePickerDay | [components/DatePickerDay.md](components/DatePickerDay.md) |
 
 ### 목록 한 줄
@@ -131,10 +135,74 @@
 | 줄의 이름·제목 | `text/neutral/primary` · semibold | 직원 이름, 공간 이름, 회의 제목, 키 이름 |
 | 값 | `text/neutral/primary` · regular | 기간, 일수, 연차 숫자(0 포함), 내용, 온도 |
 | 분류·속성 | `text/neutral/secondary` · regular | 휴가 종류, 역할, 담당 공간, 요청자, 키 끝자리, 마지막 사용 |
-| 이름 아래 보조 줄 · 시간 | `text/neutral/tertiary` 또는 `muted` (작은 글자) | 층, 아이디, 입사일, '20시간 전' |
+| 이름 아래 보조 줄 · 시간 | `text/neutral/tertiary`, 12px 캡션이면 `muted`도 가능 (아래 캡션 색 규칙) | 층, 아이디, 입사일, '20시간 전' |
 | 빈 값 | 그 칸의 색 그대로 `—` | 담당 공간 없음 |
 
 흐림(투명도)·`text/neutral/disabled`는 고를 수 없는 옵션·비활성 버튼에만 써요.
+
+## 캡션 색 규칙 (2026-12-22)
+
+작은 보조 글자를 어디까지 연하게 쓸 수 있는지 정해요. **캡션만 완화**하기로 했어요.
+
+| 글자 | 가장 연한 색 | 흰 바탕 대비 |
+|---|---|---|
+| 12px 캡션(`font-caption-*`)의 보조 정보 — 시간, 아이디, 입사일, 도움말·안내, 개수 | `text/neutral/muted` | 3.77 : 1 |
+| 그 밖의 모든 글자 — 14px 이상, 이름·값, 라벨·열 머리, 누를 수 있는 글자 | `text/neutral/tertiary` | 5.86 : 1 |
+
+- WCAG 2.2 AA(1.4.3)는 일반 글자에 4.5 : 1을 요구해요. 12px 캡션의 `muted`는 **알고 정한 예외**예요. 접근성 점검에서 이 항목은 지적될 수 있어요.
+- 점·아이콘 같은 글자가 아닌 표시는 3 : 1이 기준이라 `muted`(3.77)도 괜찮아요.
+
+## 범용 문구 규칙 (2026-12-23)
+
+정해진 문구(스낵바 · 옵션 이름 · 안내 · 빈 상태 · 버튼)에는 **상황마다 바뀌는 데이터를 넣지 않아요.** 문구는 그대로 두고 데이터만 바뀌어도 어디서든 다시 쓸 수 있어야 해요.
+
+| 넣지 않는 것 | 예 |
+|---|---|
+| 날짜 · 요일 · 시각 | `12월 31일 (목)`, `12/30 (수)`, `오후 3시` |
+| 이름 · 제목 | 할 일 제목, 사람 이름, 공간 이름 |
+| 개수 · 금액 | `3건`, `2명` |
+
+| 자리 | O | X |
+|---|---|---|
+| 스낵바 | 할 일을 추가했어요 | 할 일로 추가했어요 · 12월 31일 (목)까지 |
+| 스낵바 | 할 일을 완료했어요 | 4분기 보고서 제출 · 완료했어요 |
+| 옵션 이름 | 하루 전 오전 9시 | 하루 전 오전 9시 · 12/30 (수) |
+
+- 실제 값은 **값을 보여 주는 자리**(입력칸 · 상세의 정보 줄 · 목록의 보조 줄 · 제목)에만 보여요.
+- 데이터가 꼭 있어야 뜻이 통할 때만 넣고, 그때는 문구 틀을 정해 둬요(예: `{n}명 참석`). 화면 시안에도 틀과 예시 값을 같이 적어요.
+
+## 군더더기 문구 금지 규칙 (2026-12-23)
+
+**화면만 봐도 알 수 있는 것은 글로 설명하지 않아요.** 설명이 필요해 보이면 문구를 더하기 전에 화면(아이콘 · 위치 · 상태 표시)을 먼저 고쳐요.
+
+넣지 않는 문구:
+
+| 종류 | 예 (X) |
+|---|---|
+| 조작법 안내 — 누르기 · 체크 · 끌기처럼 흔한 조작 | 제목 앞 동그라미를 누르면 완료돼요 / 동그라미를 다시 누르면 완료가 취소돼요 |
+| 이미 보이는 것을 한 번 더 말하기 | 체크박스 아래 "체크하면 비공개가 돼요" (툴팁이 이미 설명함) |
+| 라벨 · 제목 · 상태 표시와 같은 내용 반복 | 범례 "일정 · 할 일" (색 · 모양으로 이미 구분됨) |
+
+넣는 문구 (이럴 때만):
+
+- 화면만으로는 알 수 없는 **결과 · 영향** — 예: 비공개 툴팁 "참석자에게만 보여요. 회의실에는 '비공개 일정'으로 표시돼요."
+- **되돌릴 수 없는 동작** 전 확인 · **오류** 안내 · **빈 상태** 안내
+- 문구를 넣기 전에 "이 줄을 지우면 사용자가 헷갈리거나 실수하나?"를 물어요. 아니면 지워요.
+
+## 팝업(가운데 창) 위치 규칙 (2026-12-23)
+
+새 일정 · 일정 수정 · 확인 창처럼 화면 위에 뜨는 **가운데 팝업은 화면 정가운데**(가로 · 세로 모두)에 둬요. 위쪽에 붙이지 않아요.
+
+| 항목 | 규칙 |
+|---|---|
+| 위치 | 가로 · 세로 모두 가운데. 바탕은 어둡게 가림 |
+| 화면 가장자리 여백 | 위 · 아래 최소 32px |
+| 팝업이 화면보다 길 때 | 팝업 높이는 화면 높이 − 64px까지. 넘치면 머리(제목 · 닫기)는 고정하고 본문만 스크롤 |
+| 팝업 안의 작은 목록 · 달력 | 자기 입력칸 바로 아래에 붙여요(가운데 정렬 대상 아님) |
+| 팝업 위에 뜨는 확인 창 | 아래 팝업 전체를 어둡게 가리고, 그 가운데에 둬요 |
+
+- Figma에서는 팝업을 감싸는 바탕 프레임(자동 레이아웃)의 정렬을 **가운데 · 가운데**로 두고, 위 · 아래 패딩을 같게(32px) 둬요. 위쪽 정렬로 두면 개발에서도 그대로 위쪽에 붙어요.
+- 고친 기록: 「새 일정 · 간단 등록 v3」는 팝업이 위쪽(32px)에 붙어 있었고, 개발도 그대로 반영됨 → v4에서 가운데로 고치고 개발에 수정 요청.
 
 ## 숫자로 남겨 둔 값 (Figma 변수가 없는 것)
 

@@ -4,6 +4,8 @@
 1.0.0 전(0.x)에는 MINOR에서도 prop 이름이 바뀔 수 있어요.
 
 ## 다음 버전 (아직 내보내지 않음)
+- 추가: `Link` (이동용 글자 링크, 안쪽 여백 0 · href 있으면 `<a>`, 없으면 `<button>`), `CalendarTodo` · `PanelTodo` (할 일 · 완료 시 가운데 줄), `CalendarTimeBlock` (주 · 일 보기 일정 블록, stack/row) + 계약 문서 · Code Connect
+- 문서: 범용 문구 · 군더더기 문구 금지 · 팝업 가운데 위치 규칙, Button 규칙 7 (가장자리에 Ghost 버튼 금지)
 - 고침: `npm run sync:icons`가 게시된 컴포넌트만 주는 API를 써서 게시 전 파일에선 아이콘을 못 받던 문제 → file nodes API로 바꿈. 토큰 없이 `--from` 길 추가
 - 추가: GitHub Actions "아이콘 가져오기"(매주 + 버튼), 바뀌면 PR
 - 고침: 아이콘 생성기가 black 같은 이름 색을 걸러요

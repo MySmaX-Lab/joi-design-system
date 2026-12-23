@@ -1,0 +1,16 @@
+/* JOI Office 시간표 일정 블록 — tokens.css 변수만 써요. 예외: 최소 높이 40px(시간 칸 30분 높이) */
+.block {
+  --block-bg: var(--brand-background-tertiary); --block-bar: var(--brand-background-primary); --block-hover: var(--brand-background-secondary);
+  box-sizing: border-box; display: flex; flex-direction: column; justify-content: flex-start; inline-size: 100%; min-block-size: 40px; min-width: 0; margin: 0;
+  padding: var(--spacing-4) var(--spacing-8); border: 0; border-left: var(--size-stroke-accent) solid var(--block-bar); border-radius: var(--radius-md);
+  position: relative; background: var(--block-bg); font-family: var(--font-family-base); text-align: left; overflow: hidden; cursor: pointer;
+}
+.block:hover { background: var(--block-hover); }
+.block:focus-visible { outline: var(--size-stroke-strong) solid var(--border-focus); outline-offset: -2px; }
+.row { flex-direction: row; align-items: center; gap: var(--spacing-8); }
+.title { display: flex; align-items: center; min-width: 0; font: var(--font-body-sm-semibold); color: var(--text-neutral-primary); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.row .title { flex: 0 1 auto; }
+.meta { min-width: 0; font: var(--font-caption-regular); color: var(--text-neutral-tertiary); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.row .meta { flex: 0 1 auto; }
+.lock { display: inline-flex; flex: none; margin-right: var(--spacing-4); color: var(--text-neutral-tertiary); }
+.sr { position: absolute; inline-size: 1px; block-size: 1px; margin: -1px; padding: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0; }
