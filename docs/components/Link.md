@@ -4,10 +4,26 @@
 
 | 항목 | 값 |
 |---|---|
-| 상태 | Figma만 있음 (2026-12-23). 코드는 아직 없음 |
+| 상태 | 사용 가능 (2026-12-23) |
 | Figma | `Link` 컴포넌트 세트 (Components 페이지 › Link, node `1000:1118`) · 6가지 |
-| 코드 | 추가 예정 (`<a>` 기반) |
+| 코드 | `src/components/Link/Link.tsx`, `Link.module.css` · Code Connect `figma/Link.figma.ts` |
 | 먼저 필요한 것 | `tokens.css`, 아이콘(`src/icons`) |
+
+## 0. 코드
+
+```tsx
+import { Link, IconChevronLeft } from '@mysmax-lab/joi-design-system';
+
+<Link iconStart={<IconChevronLeft />} onClick={backToList}>12월 23일 목록</Link>   // 같은 화면 안 이동 → <button>
+<Link tone="brand" href="/schedule">전체 보기</Link>                            // 주소 이동 → <a>
+```
+
+| prop | 타입 | 기본값 | 설명 |
+|---|---|---|---|
+| `children` | `ReactNode` | **필수** | 링크 글자 |
+| `href` | `string` | — | 있으면 `<a>`, 없으면 `<button type="button">` |
+| `tone` | `'neutral' \| 'brand'` | `'neutral'` | Figma Tone |
+| `iconStart` · `iconEnd` | `ReactNode` | — | 16px 아이콘. Figma Icon start/end + swap |
 
 ## 1. Figma 속성
 
@@ -38,7 +54,7 @@
 
 ## 4. 접근성 요구사항
 
-- 코드에서는 `<a>`로 만들어요(버튼 아님). 포커스 테두리가 보여야 해요.
+- 주소가 바뀌는 이동은 `<a href>`, 같은 화면 안에서 보기만 바뀌는 이동(패널의 '‹ 목록')은 `<button>`으로 그려요 — `href` 유무로 자동. 포커스 테두리가 보여야 해요.
 - 아이콘은 꾸밈이라 낭독기에서 숨겨요. 글자만으로 갈 곳이 드러나게 써요(예: "목록" 대신 "12월 23일 목록").
 
 ## 바뀐 기록

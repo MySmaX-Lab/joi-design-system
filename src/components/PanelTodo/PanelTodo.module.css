@@ -1,0 +1,22 @@
+/* JOI Office 패널 할 일 행 — tokens.css 변수만 써요. 예외: 체크 아이콘 12px */
+.row {
+  box-sizing: border-box; display: flex; align-items: center; gap: var(--spacing-10); inline-size: 100%; min-width: 0;
+  padding: var(--spacing-10) var(--spacing-12); border-radius: var(--radius-md); background: var(--background-neutral-secondary); font-family: var(--font-family-base);
+}
+.row:hover { background: var(--background-neutral-tertiary); }
+.row:has(:focus-visible) { box-shadow: inset 0 0 0 var(--size-stroke-strong) var(--border-focus); }
+.box { position: relative; display: inline-flex; flex: none; }
+.input {
+  -webkit-appearance: none; appearance: none; margin: 0; box-sizing: border-box; inline-size: var(--size-18); block-size: var(--size-18);
+  border: var(--size-stroke-icon) solid var(--control-border-default); border-radius: var(--radius-full); background: var(--background-neutral-primary); cursor: pointer;
+}
+.input:checked { border-color: var(--brand-background-primary); background: var(--brand-background-primary); }
+.input:focus-visible { outline: none; }
+.mark { position: absolute; inset: 0; display: none; align-items: center; justify-content: center; color: var(--text-inverse-primary); pointer-events: none; }
+.input:checked + .mark { display: inline-flex; }
+.text { flex: 1; min-width: 0; display: flex; flex-direction: column; margin: 0; padding: 0; border: 0; background: none; text-align: left; font: inherit; color: inherit; }
+button.text { cursor: pointer; }
+button.text:focus-visible { outline: none; }
+.title { font: var(--font-body-md-semibold); color: var(--text-neutral-primary); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.due { font: var(--font-caption-regular); color: var(--text-neutral-tertiary); }
+.done .title { color: var(--text-neutral-tertiary); text-decoration: line-through; }

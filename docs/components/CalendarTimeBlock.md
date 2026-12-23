@@ -4,9 +4,9 @@
 
 | 항목 | 값 |
 |---|---|
-| 상태 | Figma만 있음 (2026-12-23). 코드는 아직 없음 — 아래 prop은 **제안** |
+| 상태 | 사용 가능 (2026-12-23) |
 | Figma | `CalendarTimeBlock` 컴포넌트 세트 (Components 페이지, node `988:1095`) · 6가지 (Layout 2 × State 3) |
-| 코드 | 추가 예정 `src/components/CalendarTimeBlock/` |
+| 코드 | `src/components/CalendarTimeBlock/CalendarTimeBlock.tsx`, `CalendarTimeBlock.module.css` · Code Connect `figma/CalendarTimeBlock.figma.ts` |
 | 먼저 필요한 것 | `tokens.css` |
 | 쓰이는 곳 | 일정 탭 주 보기 · 일 보기 |
 
@@ -29,7 +29,7 @@
 
 보조 줄이 칸 밖으로 넘치지 않게 하려는 규칙이에요. 40px 안에 두 줄이 들어가지 않으면 한 줄로 바꿔요.
 
-## 3. 속성과 만들 수 있는 값 (제안)
+## 3. 속성과 만들 수 있는 값
 
 | prop | 타입 | 기본값 | 설명 |
 |---|---|---|---|
@@ -66,7 +66,7 @@
 
 | 항목 | 요구사항 |
 |---|---|
-| 역할 | `<button>`. 이름: "{제목}, {시간}, {장소}" (보이는 글자가 줄어도 이름은 전부) |
+| 역할 | `<button>`. 이름은 보이는 글자 그대로 "{제목}, {시간 · 장소}". 비공개면 앞에 "비공개 일정" (화면에는 자물쇠, 낭독기에는 글자) |
 | 글자 대비 | 제목 4.5:1 이상 |
 | 초점 표시 | 2px `--border-focus` |
 
@@ -79,4 +79,4 @@
 
 | 날짜 | 내용 |
 |---|---|
-| 2026-12-23 | 첫 작성 (Figma 컴포넌트 + 계약 제안) |
+| 2026-12-23 | 첫 작성 (Figma 컴포넌트 + 코드) |

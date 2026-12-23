@@ -4,9 +4,9 @@
 
 | 항목 | 값 |
 |---|---|
-| 상태 | Figma만 있음 (2026-12-23). 코드는 아직 없음 — 아래 prop은 **제안** |
+| 상태 | 사용 가능 (2026-12-23) |
 | Figma | `Row/PanelTodo` 컴포넌트 세트 (Components 페이지, node `993:1093`) · 6가지 (Done 2 × State 3) |
-| 코드 | 추가 예정 `src/components/PanelTodo/` |
+| 코드 | `src/components/PanelTodo/PanelTodo.tsx`, `PanelTodo.module.css` · Code Connect `figma/PanelTodo.figma.ts` |
 | 먼저 필요한 것 | `tokens.css`, 아이콘 `IconCheck` |
 | 쓰이는 곳 | 일정 탭 오른쪽 패널의 '할 일' 묶음 (할 일이 없으면 묶음째 숨김) |
 
@@ -19,7 +19,7 @@
 | 제목 | `--font-body-md-semibold`, 한 줄 말줄임. 미완료 `--text-neutral-primary` · 완료 `--text-neutral-tertiary` + 가운데 줄 |
 | 마감 | `--font-caption-regular`, `--text-neutral-tertiary`. 예: "12월 31일 (목)까지" |
 
-## 2. 속성과 만들 수 있는 값 (제안)
+## 2. 속성과 만들 수 있는 값
 
 | prop | 타입 | 기본값 | 설명 |
 |---|---|---|---|
@@ -70,4 +70,4 @@
 
 | 날짜 | 내용 |
 |---|---|
-| 2026-12-23 | 첫 작성 (Figma 컴포넌트 + 계약 제안) |
+| 2026-12-23 | 첫 작성 (Figma 컴포넌트 + 코드) |
