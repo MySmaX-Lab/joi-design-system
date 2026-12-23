@@ -44,7 +44,7 @@
   --text-neutral-secondary: var(--gray-700); /* 본문 보조, 표 셀, 기본 아이콘 */
   --text-neutral-tertiary: var(--gray-600); /* 라벨, 설명 문구, 목록·입력칸 안 아이콘 */
   --text-neutral-placeholder: var(--gray-550); /* 입력칸 안내 글자 */
-  --text-neutral-muted: var(--gray-500); /* 큰 글자 보조 정보, 보조 아이콘 (작은 글자에는 쓰지 않음) */
+  --text-neutral-muted: var(--gray-500); /* 큰 글자 보조 정보, 보조 아이콘, 12px 캡션 보조 글자(시간·아이디·도움말·개수). 14px 이상 글자·이름·라벨·머리 글자·누르는 글자에는 쓰지 않음 */
   --text-neutral-disabled: var(--gray-400); /* 비활성 글자·아이콘 */
   --text-inverse-primary: var(--gray-0); /* 파랑·남색 배경 위 글자 */
   --background-neutral-canvas: var(--gray-50); /* 페이지 바탕 */

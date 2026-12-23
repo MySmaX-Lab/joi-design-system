@@ -59,7 +59,7 @@ import type { SpaceRequestRowProps } from './ui';
 |---|---|---|
 | 누르는 줄 | `onClick`을 주면 줄 전체가 `<button>`이 되고 고른 줄은 `aria-current` | ✅ |
 | 포커스 표시 | 2px 파란 링 | ✅ 링 대비 5.75:1 |
-| 시간 글자 | 4.5:1 | ❌ muted 3.77 — 질문 4번 |
+| 시간 글자 | 4.5:1 | ❌ muted 3.77 — 캡션 아님(14px 이상·머리 글자): tertiary로 바꿀 것 |
 
 ## 9. 알려진 문제와 할 일
 

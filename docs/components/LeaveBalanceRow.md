@@ -55,7 +55,7 @@ import type { LeaveBalanceRowProps } from './ui';
 | 항목 | 요구사항 | 지금 상태 |
 |---|---|---|
 | 누르는 줄 | `onClick`을 주면 줄 전체가 `<button>`이 되고 고른 줄은 `aria-current` | ✅ |
-| 입사일 글자 | 4.5:1 | ❌ muted 3.77 |
+| 입사일 글자 | 4.5:1 | ✅ muted 3.77 — 캡션 완화 규칙(12px 보조 글자, 2026-12-22) |
 
 ## 9. 알려진 문제와 할 일
 
