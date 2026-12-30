@@ -23,8 +23,8 @@ export function Space2() {
         <div style={{ width: 126 }}><NavItem id="nav-badge" label="관리자" icon={<IconNavHome />} href="#" badge={12} /></div>
       </div>
       <div style={{ display: 'flex', gap: 40 }}>
-        <div style={{ height: 960 }}><Sidebar id="sb-staff" items={[...sidebarMenus.staff]} current="home" profile={{ name: 'Lindy님', role: '마이스맥스' }} /></div>
-        <div style={{ height: 960 }}><Sidebar id="sb-admin" items={[...sidebarMenus.admin]} current="home" profile={{ name: 'Lindy님', role: '마이스맥스' }} /></div>
+        <div style={{ height: 960 }}><Sidebar id="sb-staff" items={[...sidebarMenus.staff]} current="home" profile={{ name: 'Lindy님', role: '직원' }} /></div>
+        <div style={{ height: 960 }}><Sidebar id="sb-admin" items={[...sidebarMenus.admin]} current="home" profile={{ name: 'Grace님', role: '전체 관리자' }} /></div>
       </div>
       <div style={{ width: 1040 }}><PageHeader id="page-header" title="관리자" onSettings={() => {}} notifications={{ count: 5, onClick: () => {} }} /></div>
       <div style={{ width: 1040 }}><PageHeader id="page-header-full" title="홈" meta={['12월 16일 (수) 15:51', '316호 사무실', '5.8°C 맑음']} status="Google 동기화 · 2분 전" onSettings={() => {}} notifications={{ count: 5 }} action={{ label: '새 일정' }} /></div>

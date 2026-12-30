@@ -50,7 +50,7 @@ import type { SidebarProps } from './ui';
 ## 6. 정상 사용 예시
 
 ```tsx
-<Sidebar items={[...sidebarMenus.admin]} current="admin" profile={{ name: '오피스 관리자', role: '전체 관리자' }} />
+<Sidebar items={[...sidebarMenus.admin]} current="admin" profile={{ name: 'Grace님', role: '전체 관리자' }} />
 ```
 
 ## 7. 시스템을 우회하는 반례

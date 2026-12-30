@@ -107,7 +107,7 @@ dict(
            ('Name · Role (글자) + Avatar', '`profile`', '❌ 묶음', '아바타는 이름에서 만들어요.')],
   rules=['권한에 맞는 메뉴 구성을 써요(직원 · 메신저 포함 · 관리자).', '화면 높이를 채워요(부모 높이 100%).'],
   checks=dict(list=['권한에 맞는 메뉴인가', 'current가 지금 페이지와 맞는가']),
-  examples='''<Sidebar items={[...sidebarMenus.admin]} current="admin" profile={{ name: '오피스 관리자', role: '전체 관리자' }} />''',
+  examples='''<Sidebar items={[...sidebarMenus.admin]} current="admin" profile={{ name: 'Grace님', role: '전체 관리자' }} />''',
   anti=[('메뉴를 `<div>`로 직접 나열', '이동·고름 규칙이 빠져요.', '`<Sidebar … />`')],
   a11y=[('구조', '`<nav aria-label="주 메뉴">` 안의 `<ul>`.', '✅'), ('로고', "`alt=\"JOI\"`", '✅'), FOCUS],
   issues=[]),

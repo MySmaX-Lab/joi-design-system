@@ -15,6 +15,8 @@
 .item:hover { background: var(--background-neutral-secondary); }
 .item:focus-visible { outline: var(--size-stroke-strong) solid var(--border-focus); outline-offset: var(--spacing-2); }
 .icon { flex: none; display: inline-flex; }
-.label { flex: 1; min-width: 0; font: var(--font-body-lg-regular); }
+/* 숫자 배지는 메뉴 이름 바로 옆(간격 6) — Figma NavItem › Label group */
+.labelGroup { flex: 1; min-width: 0; display: flex; align-items: center; gap: var(--spacing-6); }
+.label { min-width: 0; font: var(--font-body-lg-regular); }
 .selected, .selected:hover { background: var(--brand-background-secondary); color: var(--brand-text-primary); }
 .selected .label { font: var(--font-body-lg-semibold); }
