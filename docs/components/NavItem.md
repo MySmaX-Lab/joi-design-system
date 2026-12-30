@@ -23,7 +23,7 @@ import type { NavItemProps } from './ui';
 |---|---|---|---|
 | label · icon | string · ReactNode | **필수** | 메뉴 이름, `IconNav*` 아이콘 |
 | selected | boolean | false | 지금 페이지 |
-| badge | number | 없음 | 0보다 크면 빨간 숫자 배지 |
+| badge | number | 없음 | 0보다 크면 빨간 숫자 배지. 메뉴 이름 바로 옆(간격 6px)에 붙어요 |
 | href 등 | a 속성 | — | `<a>`에 전달 |
 
 ## 3. Figma 속성 ↔ 코드 prop 대응표
@@ -32,7 +32,7 @@ import type { NavItemProps } from './ui';
 |---|---|---|---|
 | Label · Icon | `label` · `icon` | ✅ | — |
 | Selected | `selected` | ✅ | `aria-current="page"`도 함께. |
-| Show badge + 안쪽 CountBadge | `badge` | ❌ 둘 → 하나 | 숫자를 주면 보여요. |
+| Show badge + 안쪽 CountBadge | `badge` | ❌ 둘 → 하나 | 숫자를 주면 보여요. Figma에선 Label group 안에서 Label 바로 옆이에요. |
 | State (Default · Hover · Focus) | CSS 상태 | ❌ | 브라우저가 판단해요. |
 
 ## 4. 쓰는 원칙

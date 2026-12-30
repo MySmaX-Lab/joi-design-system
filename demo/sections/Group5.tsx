@@ -19,9 +19,9 @@ export function Group5() {
       <div style={W(998)}><SpaceRequestRow id="g5-req" status={{ label: '처리 중', tone: 'warning' }} space="108호 회의실" category="청소" description="오전 회의 후 화이트보드가 지워지지 않은 채로 있어요." requester="David" time="20시간 전" /></div>
       <div style={W(998)}><SpaceRequestRow id="g5-req-auto" status={{ label: '처리 중', tone: 'warning' }} space="317호 회의실" category="장비 고장" description="디스플레이가 켜지지 않아요" autoDetected time="3분 전" /></div>
       <div style={W(582)}><SpaceFeedbackRow id="g5-fb" status={{ label: '확인 중', tone: 'brand' }} space="316호 사무실" floor="3층" votes={[{ kind: 'hot', label: '덥다', count: 6 }, { kind: 'cold', label: '춥다', count: 1 }]} temperature="27.6°C" level={{ label: '높음', tone: 'high' }} time="45분 전" /></div>
-      <div style={W(542)}><MemberRow id="g5-member-c" layout="compact" name="오피스 관리자" username="admin" memberRole="전체 관리자" workspace="316호 사무실" onClick={() => {}} /></div>
-      <div style={W(998)}><MemberRow id="g5-member" name="오피스 관리자" username="admin" memberRole="전체 관리자" workspace="316호 사무실" spaces="모든 공간" employment="정규직 · 월–금" onClick={() => {}} /></div>
-      <div style={W(998)}><ApiKeyRow id="g5-key" name="회의실 준비 시나리오" keyTail="…8sRb" issued="2026-11-20 · 오피스 관리자" lastUsed="오늘 13:52" onRevoke={() => {}} /></div>
+      <div style={W(542)}><MemberRow id="g5-member-c" layout="compact" name="Grace" username="grace" memberRole="전체 관리자" workspace="316호 사무실" onClick={() => {}} /></div>
+      <div style={W(998)}><MemberRow id="g5-member" name="Grace" username="grace" memberRole="전체 관리자" workspace="316호 사무실" spaces="모든 공간" employment="정규직 · 월–금" onClick={() => {}} /></div>
+      <div style={W(998)}><ApiKeyRow id="g5-key" name="회의실 준비 시나리오" keyTail="…8sRb" issued="2026-11-20 · Grace" lastUsed="오늘 13:52" onRevoke={() => {}} /></div>
       <ol style={{ ...W(952), margin: 0, padding: 0 }}><SetupStep id="g5-step" number={2} title="OAuth & Permissions › Redirect URLs에 아래 주소를 넣어 주세요" value="https://office.joi-platform.com/office/api/slack/oauth/callback" /></ol>
       <div style={W(998)}><LeaveRecordRow id="g5-leave" name="David" type="연차" period="2026-11-24" days="1일" /></div>
       <div style={W(542)}><LeaveBalanceRow id="g5-bal-c" layout="compact" name="David" joined="입사 2025-11-17" granted={15} used={1} planned={0} remaining={14} /></div>
@@ -62,8 +62,8 @@ export function Group5() {
       </SettingsCard></div>
       <div style={W(1040)}><SettingsCard id="g5-set-keys" icon={<IconKey />} title="시나리오 알림" status={{ label: '키 2/10', tone: 'success' }} actions={<Button variant="secondary">새 키 발급</Button>} footerAction={{ label: '시나리오 호출 예시', onClick: () => {} }}>
         <ApiKeyList>
-          <ApiKeyRow name="회의실 준비 시나리오" keyTail="…8sRb" issued="2026-11-20 · 오피스 관리자" lastUsed="오늘 13:52" onRevoke={() => {}} />
-          <ApiKeyRow name="퇴근 절전 시나리오" keyTail="…Lw3N" issued="2026-12-02 · 오피스 관리자" lastUsed="어제 19:05" onRevoke={() => {}} />
+          <ApiKeyRow name="회의실 준비 시나리오" keyTail="…8sRb" issued="2026-11-20 · Grace" lastUsed="오늘 13:52" onRevoke={() => {}} />
+          <ApiKeyRow name="퇴근 절전 시나리오" keyTail="…Lw3N" issued="2026-12-02 · Grace" lastUsed="어제 19:05" onRevoke={() => {}} />
         </ApiKeyList>
       </SettingsCard></div>
       <div style={W(350)}><ResultNote id="g5-result">필터를 교체했어요.</ResultNote></div>

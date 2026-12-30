@@ -10,7 +10,7 @@ import styles from './Sidebar.module.css';
  * 로고 · 메뉴 · 아래 프로필.
  *
  * Figma 속성 → 코드 prop
- * - Menu: Staff · Staff+Messenger · Admin → `items` (메뉴 배열을 직접 넘겨요. 아래 `sidebarMenus`에 세 가지가 준비돼 있어요)
+ * - Menu: Staff · Admin → `items` (메뉴 배열을 직접 넘겨요. `sidebarMenus`에 두 가지가 준비돼 있어요)
  * - 고른 메뉴(Item의 Selected) → `current` (메뉴 key)
  * - Name · Role (글자) + Avatar → `profile` ({ name, role })
  */

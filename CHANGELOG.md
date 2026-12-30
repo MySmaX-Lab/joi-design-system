@@ -4,6 +4,10 @@
 1.0.0 전(0.x)에는 MINOR에서도 prop 이름이 바뀔 수 있어요.
 
 ## 다음 버전 (아직 내보내지 않음)
+- 바뀜: `NavItem` 숫자 배지가 줄 오른쪽 끝 대신 메뉴 이름 바로 옆(간격 6px)에 붙어요. Figma `NavItem`도 Label group으로 맞춤
+- 예시 데이터: 사이드바 프로필 역할을 회사 이름('마이스맥스') 대신 역할('직원')로, 전체 관리자 예시 이름을 'Grace'로
+- 바뀜(부서지는 변경): 사이드바 메뉴 정리 — `sidebarMenus.staff`는 홈 · 일정 · 공간, `sidebarMenus.admin`은 홈 · 일정 · 공간 · 자동화 · 관리자. `sidebarMenus.staffMessenger`는 없앴어요(쓰던 곳은 `staff`로 바꿔 주세요). Figma `Sidebar`도 Menu=Staff · Admin 두 가지로 맞춤
+- 아이콘: Figma에서 새로 가져옴 — `IconNavAutomation`(자동화 메뉴), `IconRefresh`, `IconWifiOff`. `IconSettings`는 Figma 원본 기준으로 다시 만듦(선 굵기 1.5)
 - 고침: `npm run sync:icons`가 게시된 컴포넌트만 주는 API를 써서 게시 전 파일에선 아이콘을 못 받던 문제 → file nodes API로 바꿈. 토큰 없이 `--from` 길 추가
 - 추가: GitHub Actions "아이콘 가져오기"(매주 + 버튼), 바뀌면 PR
 - 고침: 아이콘 생성기가 black 같은 이름 색을 걸러요

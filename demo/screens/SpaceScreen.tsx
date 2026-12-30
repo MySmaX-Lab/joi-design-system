@@ -80,7 +80,7 @@ export function SpaceScreen({ initial = '108' }: { initial?: string }) {
 
   return (
     <div className={s.screen}>
-      <Sidebar className={s.sidebar} items={[...sidebarMenus.staff]} current="spaces" profile={{ name: 'Lindy님', role: '마이스맥스' }} onNavigate={() => {}} />
+      <Sidebar className={s.sidebar} items={[...sidebarMenus.staff]} current="spaces" profile={{ name: 'Lindy님', role: '직원' }} onNavigate={() => {}} />
       <div className={s.main}>
         <PageHeader className={s.header} title="공간" onSettings={() => {}} notifications={{ count: 2, onClick: () => {} }}
           action={{ label: '문제 알리기', icon: <IconMessage />, variant: 'secondary', onClick: () => setReportOpen(true) }} />
